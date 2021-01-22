@@ -1,6 +1,7 @@
 # **Base de datos preliminar sobre datos biográficos y de trayectoria criminal de los comparecientes que tienen la calidad de excombatientes de las FARC-EP** 
 
-### 1. **Nombre de la base de datos**:    ENTREVISTAS_FARC.xlsx
+### 1. **Nombre de la base de datos**:    
+ENTREVISTAS_FARC.xlsx
 
 ### 1.1. **Descripción del contenido de información de cada conjunto de datos:** 
 Base de datos preliminar sobre los datos biográficos y de trayectoria criminal de los comparecientes que tienen la calidad de excombatientes de las FARC-EP y las personas que solicitaron admisión ante la JEP de datos que construyó el Equipo de Prevención. 
