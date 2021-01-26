@@ -18,8 +18,12 @@ El propósito de esta wiki es documentar el estado actual de las bases de datos 
 
 ### Listado de bases de datos
 
-	
-	
+Nombre | Analista  | Fase |
+---|---|---|	
+Los comparecientes con apertura de incidente de incumplimiento de régimen de condicionalidad|  |  |
+Los comparecientes excluidos de la JEP |  |  |	
+Los comparecientes que han sido llamados a versiones voluntarias |  |  |
+Los comparecientes que tienen la calidad de excombatientes de las FARC EP |  |  |
 	
 	
 
