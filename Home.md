@@ -20,10 +20,11 @@ El propósito de esta wiki es documentar el estado actual de las bases de datos 
 
 Nombre | Analista  | Fase |
 ---|---|---|	
-[Los comparecientes con apertura de incidente de incumplimiento de régimen de condicionalidad](https://github.com/sandra-parra/UIA/wiki/Los-comparecientes-con-apertura-de-incidente-de-incumplimiento-de-r%C3%A9gimen-de-condicionalidad)|  | - [ ]  |
+[Los comparecientes con apertura de incidente de incumplimiento de régimen de condicionalidad](https://github.com/sandra-parra/UIA/wiki/Los-comparecientes-con-apertura-de-incidente-de-incumplimiento-de-r%C3%A9gimen-de-condicionalidad)|  |  |
 [Los comparecientes excluidos de la JEP](https://github.com/sandra-parra/UIA/wiki/Los-comparecientes-excluidos-de-la-JEP) |  |  |	
 [Los comparecientes que han sido llamados a versiones voluntarias](https://github.com/sandra-parra/UIA/wiki/Los-comparecientes-que-han-sido-llamados-a-versiones-voluntarias) |  |  |
 [Los comparecientes que tienen la calidad de excombatientes de las FARC EP](https://github.com/sandra-parra/UIA/wiki/Los-comparecientes-que-tienen-la-calidad-de-excombatientes-de-las-FARC-EP) |  |  |
 	
 	
 
+- [x] 
