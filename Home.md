@@ -1,1 +1,1 @@
-Welcome to the GRANCE wiki!
+![](https://github.com/sandra-parra/UIA/blob/wikis/wiki_images/Logo%20JEP%20-%20Unidad%20de%20investigacio%CC%81n%20y%20acusacio%CC%81n%20(azul).png)
