@@ -15,6 +15,7 @@ El propósito de esta wiki es documentar el estado actual de las bases de datos 
 6. Mecanismo jurídico de la recepción de la información. 
 7. Metodología de recolección de los datos.
 8. Periodo de tiempo reflejado en la base
+9. Cita
 
 ### Listado de bases de datos
 
