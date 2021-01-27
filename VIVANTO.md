@@ -1,5 +1,5 @@
 | Nombre        | Descripción           | 
-| ------------- |:-------------:| 
+| ------------- |-------------| 
 | ¿Que es VIVANTO?     | La consulta individual de VIVANTO permite consultar la información de las víctimas del Registro Único de Víctimas| 
 |Ruta de acceso |METABASE<br> https://vivantov2.unidadvictimas.gov.co/|
 |Perfiles de usuario del aplicativo:| Verificador y Asistencial  |
