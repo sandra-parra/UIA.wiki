@@ -19,7 +19,7 @@ El propósito de esta wiki es documentar el estado actual de las bases de datos 
 
 ### Listado de bases de datos
 
-Nombre | Analista  | Fase |
+Nombre | Responsable  | Transición |
 ---|---|---|	
 [Los comparecientes con apertura de incidente de incumplimiento de régimen de condicionalidad](https://github.com/sandra-parra/UIA/wiki/Los-comparecientes-con-apertura-de-incidente-de-incumplimiento-de-r%C3%A9gimen-de-condicionalidad)|  |  |
 [Los comparecientes excluidos de la JEP](https://github.com/sandra-parra/UIA/wiki/Los-comparecientes-excluidos-de-la-JEP) |  |  |	
