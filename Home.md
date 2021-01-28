@@ -35,3 +35,4 @@ Nombre | Responsable  | Transición |
 [SIIJT](https://github.com/sandra-parra/UIA/wiki/SIIJT) |||
 [EL INFORME](https://github.com/sandra-parra/UIA/wiki/EL-INFORME) |||
 [INFORMACIÓN AWA](https://github.com/sandra-parra/UIA/wiki/INFORMACI%C3%93N-AWA) |||
+[SENTENCIAS DEL MINISTERIO DE DEFENSA](https://github.com/sandra-parra/UIA/wiki/SENTENCIAS-DEL-MINISTERIO-DE-DEFENSA) |||
