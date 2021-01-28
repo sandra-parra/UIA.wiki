@@ -29,5 +29,6 @@ Nombre | Responsable  | Transición |
 [GÉNESIS](https://github.com/sandra-parra/UIA/wiki/G%C3%89NESIS) | | | 
 [ÓRDENES DE BATALLA](https://github.com/sandra-parra/UIA/wiki/%C3%93RDENES-DE-BATALLA)	| | | 
 [SIRDEC](https://github.com/sandra-parra/UIA/wiki/SIRDEC)| | | 
+[HOJAS DE VIDA](https://github.com/sandra-parra/UIA/wiki/HOJAS-DE-VIDA) |||
 
  
