@@ -34,3 +34,4 @@ Nombre | Responsable  | Transición |
 [LAYNA](https://github.com/sandra-parra/UIA/wiki/LAYNA) |||
 [SIIJT](https://github.com/sandra-parra/UIA/wiki/SIIJT) |||
 [EL INFORME](https://github.com/sandra-parra/UIA/wiki/EL-INFORME) |||
+[INFORMACION AWA](https://github.com/sandra-parra/UIA/wiki/INFORMACI%C3%93N-AWA) |||
