@@ -31,4 +31,4 @@ Nombre | Responsable  | Transición |
 [SIRDEC](https://github.com/sandra-parra/UIA/wiki/SIRDEC)| | | 
 [HOJAS DE VIDA](https://github.com/sandra-parra/UIA/wiki/HOJAS-DE-VIDA) |||
 [OACP](https://github.com/sandra-parra/UIA/wiki/OACP) |||
- 
+[LAYNA](https://github.com/sandra-parra/UIA/wiki/LAYNA) |||
