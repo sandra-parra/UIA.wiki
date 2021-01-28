@@ -1,0 +1,10 @@
+Nombre | Descripción |
+-------- | --------- |
+Formato de la información: | Base de datos |
+Usuarios de acceso | GRANCE |
+Medio de obtención | ..\..\CONVENIOS\Convenio CNMH - JEP.pdf |
+Contenido | Casos <br>Personas |
+Quienes Tienen acceso | GRANCE |
+Como solicitarlo | La gestión del acceso la  solicitan con Juan David Monsalve |
+Cita | Base de datos de hechos victimizantes del CNMH, cuyo acceso fue otorgado al GRANCE a través del convenio interadministrativo N° 0015 del 5 de julio de 2018. |
+
