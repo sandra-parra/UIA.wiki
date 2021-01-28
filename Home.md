@@ -39,3 +39,4 @@ Nombre | Responsable  | Transición |
 [COALICO](https://github.com/sandra-parra/UIA/wiki/COALICO) |||
 [SIEDCO](https://github.com/sandra-parra/UIA/wiki/SIEDCO) |||
 [ALISTAMIENTO FARC](https://github.com/sandra-parra/UIA/wiki/ALISTAMIENTO-FARC) |||
+[ALISTAMIENTO FUERZA PÚBLICA](https://github.com/sandra-parra/UIA/wiki/ALISTAMIENTO-FUERZA-P%C3%9ABLICA) |||
