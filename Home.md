@@ -33,3 +33,4 @@ Nombre | Responsable  | Transición |
 [OACP](https://github.com/sandra-parra/UIA/wiki/OACP) |||
 [LAYNA](https://github.com/sandra-parra/UIA/wiki/LAYNA) |||
 [SIIJT](https://github.com/sandra-parra/UIA/wiki/SIIJT) |||
+[EL INFORME](https://github.com/sandra-parra/UIA/wiki/EL-INFORME) |||
