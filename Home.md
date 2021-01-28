@@ -41,3 +41,4 @@ Nombre | Responsable  | Transición |
 [ALISTAMIENTO FARC](https://github.com/sandra-parra/UIA/wiki/ALISTAMIENTO-FARC) |||
 [ALISTAMIENTO FUERZA PÚBLICA](https://github.com/sandra-parra/UIA/wiki/ALISTAMIENTO-FUERZA-P%C3%9ABLICA) |||
 [CNMH](https://github.com/sandra-parra/UIA/wiki/CNMH) |||
+[CONSULTA DE CENSO INDÍGENA DEL MINISTERIO DEL INTERIOR – DIRECCIÓN DE ASUNTOS INDÍGENAS](https://github.com/sandra-parra/UIA/wiki/CONSULTA-DE-CENSO-IND%C3%8DGENA-DEL-MINISTERIO-DEL-INTERIOR-%E2%80%93-DIRECCI%C3%93N-DE-ASUNTOS-IND%C3%8DGENAS) |||
