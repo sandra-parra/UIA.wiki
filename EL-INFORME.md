@@ -1,4 +1,4 @@
-![](https://github.com/sandra-parra/UIA/blob/wikis/wiki_images/Logo%20JEP%20-%20Unidad%20de%20investigacio%CC%81n%20y%20acusacio%CC%81n%20(azul)10cm.png)
+[![](https://github.com/sandra-parra/UIA/blob/wikis/wiki_images/Logo%20JEP%20-%20Unidad%20de%20investigacio%CC%81n%20y%20acusacio%CC%81n%20(azul)10cm.png)](https://github.com/sandra-parra/UIA/wiki)
 ## EL INFORME
 Nombre | Descripción |
 --------| --------|
@@ -9,3 +9,6 @@ LAYNA, JEP-UIA. <br>Consultado el 19/02/2020 | EL INFORME, JEP-GRAI. <br>Consult
 ¿Quiénes tienen acceso? | Usuarios: GRANCE|
 ¿Cómo solicitarlo? | La gestión del acceso la  solicitan con Juan David Monsalve|
 Cita | EL INFORME-JEP-GRAI.URL: https://elinforme.jep.gov.co/  <br>Consultado el xx/xx/xxxx.|
+
+
+[Regresar](https://github.com/sandra-parra/UIA/wiki)
