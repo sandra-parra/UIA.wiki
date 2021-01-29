@@ -10,3 +10,6 @@ Contenido de la carpeta en repositorio| CAPACIDAD COMUNICACIONES <br>CAPACIDAD D
 Quienes tienen acceso| GRANCE |
 Como solicitarlo | La gestión del acceso la  solicitan con Juan David Monsalve |
 Cita | Nombre del documento a citar. Dirección de Apoyo a la Investigación y Análisis Contra la Criminalidad Organizada (DAIACCO) Despacho 66, Fiscalía General de la Nación. Remitido al Grupo de Análisis, Contexto y Estadística mediante oficio 20192000192613 del 27 de junio de 2019. Pág. xxx|
+
+
+```Regresar```
