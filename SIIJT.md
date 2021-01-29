@@ -1,4 +1,4 @@
-![](https://github.com/sandra-parra/UIA/blob/wikis/wiki_images/Logo%20JEP%20-%20Unidad%20de%20investigacio%CC%81n%20y%20acusacio%CC%81n%20(azul)10cm.png)
+[![](https://github.com/sandra-parra/UIA/blob/wikis/wiki_images/Logo%20JEP%20-%20Unidad%20de%20investigacio%CC%81n%20y%20acusacio%CC%81n%20(azul)10cm.png)](https://github.com/sandra-parra/UIA/wiki)
 ## SIIJT
 Nombre | Descripción|
 -------|--------|
@@ -9,3 +9,5 @@ Medio de obtención| \\172.17.50.101\UIA\GRANCE\TRABAJO INTERNO\CONVENIOS\Conven
 ¿Quiénes tienen acceso? | Usuarios: GRANCE|
 ¿Cómo solicitarlo? | La gestión del acceso la  solicitan con Juan David Monsalve|
 Cita | Sistema de Información Interinstitucional de Justicia Transicional –SIIJT del Ministerio de Justicia y del Derecho. [Consulta en línea]. Autorizada mediante protocolo de intercambio de información suscrito en 13 de noviembre de 2018. URL https://www.siijtdp.gov.co/SIIJYP/Modulos/Administracion/Seguridad/Account/LogOn?ReturnUrl=%2fSIIJYP <br>Consultado en xx (día mes año). |
+
+[Regresar](https://github.com/sandra-parra/UIA/wiki)
