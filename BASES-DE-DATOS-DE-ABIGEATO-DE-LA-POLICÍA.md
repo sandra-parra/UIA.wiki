@@ -1,4 +1,4 @@
-![](https://github.com/sandra-parra/UIA/blob/wikis/wiki_images/Logo%20JEP%20-%20Unidad%20de%20investigacio%CC%81n%20y%20acusacio%CC%81n%20(azul)10cm.png)
+[![](https://github.com/sandra-parra/UIA/blob/wikis/wiki_images/Logo%20JEP%20-%20Unidad%20de%20investigacio%CC%81n%20y%20acusacio%CC%81n%20(azul)10cm.png)](https://github.com/sandra-parra/UIA/wiki)
 ## BASES DE DATOS DE ABIGEATO DE LA POLICÍA
 Nombre | Descripción |
 -------- | ----------- |
@@ -6,3 +6,5 @@ Qué es | La Policía Nacional de Colombia desarrolla la operación estadística
 Medio de obtención | Datos abiertos pagina web de la policía https://www.policia.gov.co/delitos-de-impacto/abigeato |
 Descripción de la fuente | Contiene las cifras año a año del delito de abigeato (hurto de cabezas de ganado) consolidando datos del Sistema Estadístico, Delincuencial Contravencional y Operativo de la Policía Nacional – SIEDCO, DIJIN y Policía Nacional. |
 Cita | Policía Nacional. Dirección de Investigación Criminal e Interpol.  (año xxxx). Hurto a cabezas de ganado. Tomado de la página web  https://www.policia.gov.co/delitos-de-impacto/abigeato. Consultado el xx/xx/xxxx |
+
+[Regresar](https://github.com/sandra-parra/UIA/wiki)
