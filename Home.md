@@ -46,4 +46,4 @@ Nombre | Responsable  | Transición |
 [OBSERVATORIO DEL DELITO](https://github.com/sandra-parra/UIA/wiki/OBSERVATORIO-DEL-DELITO) |||
 [BASE DE DATOS UNICA AFILIADOS AL SGSSS- ADRES](https://github.com/sandra-parra/UIA/wiki/BASE-DE-DATOS-UNICA-AFILIADOS-AL-SGSSS--ADRES) |||
 [OBSERVATORIO DE MEMORIA Y CONFLICTO DEL CNMH](https://github.com/sandra-parra/UIA/wiki/OBSERVATORIO-DE-MEMORIA-Y-CONFLICTO-DEL-CNMH) |||
-
+[INSUMOS CASOS GRANCE](https://github.com/sandra-parra/UIA/wiki/INSUMOS-CASOS-GRANCE) |||
