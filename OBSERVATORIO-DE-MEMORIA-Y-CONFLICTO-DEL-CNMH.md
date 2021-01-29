@@ -1,3 +1,5 @@
+![](https://github.com/sandra-parra/UIA/blob/wikis/wiki_images/Logo%20JEP%20-%20Unidad%20de%20investigacio%CC%81n%20y%20acusacio%CC%81n%20(azul)10cm.png)
+## OBSERVATORIO DE MEMORIA Y CONFLICTO DEL CNMH
 Nombre| Descripción |
 ------| ---------|
 Qué es | El Observatorio de Memoria y Conflicto (OMC) es un sistema de información que documenta hechos de violencia en el marco del conflicto armado, a partir de la integración de fuentes sociales e institucionales y la unificación de criterios de registro y clasificación, como contribución al esclarecimiento histórico y el reconocimiento a la pluralidad de memorias.|
