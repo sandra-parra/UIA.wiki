@@ -1,4 +1,4 @@
-![](https://github.com/sandra-parra/UIA/blob/wikis/wiki_images/Logo%20JEP%20-%20Unidad%20de%20investigacio%CC%81n%20y%20acusacio%CC%81n%20(azul)10cm.png)
+[![](https://github.com/sandra-parra/UIA/blob/wikis/wiki_images/Logo%20JEP%20-%20Unidad%20de%20investigacio%CC%81n%20y%20acusacio%CC%81n%20(azul)10cm.png)](https://github.com/sandra-parra/UIA/wiki)
 ## SIEDCO
 Nombre | Descripción |
 ------| ----------|
@@ -11,3 +11,5 @@ Descripción de la fuente|HOMICIDIOS EN PERSONA PROTEGIDA Y MUERTES  <br>ILEGÍT
 ¿Cómo solicitarlo?| La gestión del acceso la  solicitan con Juan David Monsalve|
 Cita | Sistema de Información Estadístico, Delincuencial, Contravencional y Operativo de la Policía Nacional – SIEDCO: https://www.policia.gov.co/grupo-informaci%C3%B3n-criminalidad/estadistica-delictiva, consultado el xx,xx,xxxx.|
 
+
+[Regresar](https://github.com/sandra-parra/UIA/wiki)
