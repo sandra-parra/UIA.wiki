@@ -1,4 +1,4 @@
-![](https://github.com/sandra-parra/UIA/blob/wikis/wiki_images/Logo%20JEP%20-%20Unidad%20de%20investigacio%CC%81n%20y%20acusacio%CC%81n%20(azul)10cm.png)
+[![](https://github.com/sandra-parra/UIA/blob/wikis/wiki_images/Logo%20JEP%20-%20Unidad%20de%20investigacio%CC%81n%20y%20acusacio%CC%81n%20(azul)10cm.png)](https://github.com/sandra-parra/UIA/wiki)
 ##  Información preliminar sobre los comparecientes que han sido llamados a versiones voluntarias
 
 ### 1. **Nombre de la base de datos**:    
@@ -58,3 +58,6 @@ Garantizar la seguridad y protección de datos de la información que gestione e
 Teniendo en cuenta el artículo 17 de la Ley 1922 de 2018 por medio del cual se indica que:<br> 
                "Las Salas y Secciones podrán ordenar la elaboración de informes de análisis preliminares o de fondo, temáticos, de contexto, patrones de macrocriminalidad o macrovictimización, análisis de casos, redes de vínculos y otros, para apoyar los procedimientos; sin embargo, en ningún caso estos podrán ser utilizados como medio de prueba para formular acusaciones o atribuir responsabilidades de carácter individual."
 
+
+
+[Regresar](https://github.com/sandra-parra/UIA/wiki)
