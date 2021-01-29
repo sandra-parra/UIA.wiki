@@ -45,4 +45,5 @@ Nombre | Responsable  | Transición |
 [BASES DE DATOS DE ABIGEATO DE LA POLICÍA](https://github.com/sandra-parra/UIA/wiki/BASES-DE-DATOS-DE-ABIGEATO-DE-LA-POLIC%C3%8DA) |||
 [OBSERVATORIO DEL DELITO](https://github.com/sandra-parra/UIA/wiki/OBSERVATORIO-DEL-DELITO) |||
 [BASE DE DATOS UNICA AFILIADOS AL SGSSS- ADRES](https://github.com/sandra-parra/UIA/wiki/BASE-DE-DATOS-UNICA-AFILIADOS-AL-SGSSS--ADRES) |||
+[OBSERVATORIO DE MEMORIA Y CONFLICTO DEL CNMH](https://github.com/sandra-parra/UIA/wiki/OBSERVATORIO-DE-MEMORIA-Y-CONFLICTO-DEL-CNMH) |||
 
