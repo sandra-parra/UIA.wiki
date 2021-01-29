@@ -1,3 +1,5 @@
+![](https://github.com/sandra-parra/UIA/blob/wikis/wiki_images/Logo%20JEP%20-%20Unidad%20de%20investigacio%CC%81n%20y%20acusacio%CC%81n%20(azul)10cm.png)
+## CONSULTA DE CENSO INDÍGENA DEL MINISTERIO DEL INTERIOR - DIRECCIÓN DE ASUNTOS INDÍGENAS
 Nombre | Descripción |
 ------- | ---------|
 Qué es: | Es una base de datos abierta que genera un certificado de PDF en caso de encontrarse coincidencia con el número de: NUIP, LI, CC, NIT, RUT, CE, TI, OT y RC.|
