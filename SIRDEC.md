@@ -1,4 +1,4 @@
-![](https://github.com/sandra-parra/UIA/blob/wikis/wiki_images/Logo%20JEP%20-%20Unidad%20de%20investigacio%CC%81n%20y%20acusacio%CC%81n%20(azul)10cm.png)
+[![](https://github.com/sandra-parra/UIA/blob/wikis/wiki_images/Logo%20JEP%20-%20Unidad%20de%20investigacio%CC%81n%20y%20acusacio%CC%81n%20(azul)10cm.png)](https://github.com/sandra-parra/UIA/wiki)
 ## SIRDEC
 Nombre|Descripción |
 -------| ----------- |
@@ -11,3 +11,5 @@ Medio de obtención |\\172.17.50.101\UIA\GRANCE\TRABAJO INTERNO\OFICIOS DE REMIS
 Cita 1. (Cuando se descarga de metabase UIA)|Jurisdicción Especial para la Paz [Metabase] Base de datos del Sistema de Información Red de Desaparecidos y Cadáveres – SIRDEC del Instituto de Medicina Legal y Ciencias Forenses. Obtenida mediante Inspección judicial realizada en octubre 03 de 2018. Consultados el xxx (día mes año). |
 Cita 2. (Cuando se hace del aplicativo de Medicina Legal directamente)|Sistema de Información Red de Desaparecidos y Cadáveres – SIRDEC del Instituto de Medicina Legal y Ciencias Forenses. [Consulta en línea]. Autorizada mediante acuerdo de confidencialidad y gestión de usuario suscrito en febrero 02 de 2020 URL http://sirdec.medicinalegal.gov.co:8083/sirdec/main/sistema.jsp Consultado en xx (día mes año). |
 
+
+[Regresar](https://github.com/sandra-parra/UIA/wiki)
