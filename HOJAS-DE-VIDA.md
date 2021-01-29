@@ -1,4 +1,4 @@
-![](https://github.com/sandra-parra/UIA/blob/wikis/wiki_images/Logo%20JEP%20-%20Unidad%20de%20investigacio%CC%81n%20y%20acusacio%CC%81n%20(azul)10cm.png)
+[![](https://github.com/sandra-parra/UIA/blob/wikis/wiki_images/Logo%20JEP%20-%20Unidad%20de%20investigacio%CC%81n%20y%20acusacio%CC%81n%20(azul)10cm.png)](https://github.com/sandra-parra/UIA/wiki)
 ## HOJAS DE VIDA
 Nombre | Descripción |
 --------| -----------|
@@ -10,3 +10,6 @@ Documento Soporte del medio de obtención | \\172.17.50.101\UIA\GRANCE\TRABAJO I
 ¿Quiénes tienen acceso? | GRANCE |
 ¿Cómo solicitarlo? |La gestión del acceso la  solicitan con Juan David Monsalve |
 Cita | Hojas de Vida Bloque Oriental (o el que corresponda) de la FARC-EP, obtenidas de Fiscalía General de la Nación archivos allegado por el Despacho del Fiscal ante Sala Mauricio Aguirre Patiño mediante Oficio Nro. 176  radicado: 20192000063863 del 4 de marzo de 2019.   Hoja de vida de XXX (persona que perteneció a las FARC EP) |
+
+
+[Regresar](https://github.com/sandra-parra/UIA/wiki)
