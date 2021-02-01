@@ -1,6 +1,9 @@
 ![](https://github.com/sandra-parra/UIA/blob/wikis/wiki_images/Logo%20JEP%20-%20Unidad%20de%20investigacio%CC%81n%20y%20acusacio%CC%81n%20(azul).png)
-###  Proyecto de análisis de datos del Sistema Integral de Verdad, Justicia, Reparación y No Repetición (SIVJRNR) 
+### UNIDAD DE INVESTIGACIÓN Y ACUSACIÓN
 
+La Unidad de Investigación y Acusación es el órgano de la JEP encargado de las investigaciones y del ejercicio de la acción penal cuando los presuntos autores individuales o colectivos de graves violaciones a los derechos humanos o infracciones al Derecho Internacional Humanitario no reconocen verdad plena o responsabilidad.
+
+La Unidad es el órgano rector de la JEP en materia de policía judicial y colabora permanentemente en la documentación y juzgamiento de crímenes atroces que llevan a cabo las diferentes Salas y Secciones del Tribunal para la Paz.
 
 
 
