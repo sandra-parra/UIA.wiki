@@ -2,7 +2,7 @@
 ###  Proyecto de análisis de datos del Sistema Integral de Verdad, Justicia, Reparación y No Repetición (SIVJRNR) 
 
 
-Este proyecto se establece como parte del interés de la Unidad de Investigación y Acusación (UIA) especialmente de GRANCE de realizar una investigación de violaciones de derechos humanos durante el conflicto armado colombiano. Esta investigación es financiada por la Cooperación Internacional en el marco de la implementación del Acuerdo de Paz firmado entre el Gobierno de Colombia y las Fuerzas Armadas Revolucionarias de Colombia (FARC-EP) en 2018.
+
 
 
 El propósito de esta wiki es documentar el estado actual de las bases de datos usadas para este proyecto. Usaremos los siguientes criterios:
