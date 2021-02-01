@@ -12,7 +12,7 @@ Base de datos que construyó el equipo de prevención con la información prelim
 
 **2.1. Formato:** Archivo de excel
 
-**2.2. Frecuencia de actualización:** Unica entrega.
+**2.2. Frecuencia de actualización:** 
 
 **2.3. Fecha de entrega:**
 
