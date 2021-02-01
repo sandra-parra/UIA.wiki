@@ -10,7 +10,7 @@ Base de datos preliminar sobre los datos biográficos y de trayectoria criminal 
 
 ### 2. **Información de la base**
 
-**2.1. Formato:** Archivo de excel.xls
+**2.1. Formato:** Archivo de excel
 
 **2.2. Frecuencia de actualización:** Unica entrega.
 
