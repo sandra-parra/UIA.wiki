@@ -21,29 +21,29 @@ El propósito de esta wiki es documentar el estado actual de las bases de datos 
 
 Nombre | Responsable  | Transición |
 ---|---|---|	
-[Los comparecientes con apertura de incidente de incumplimiento de régimen de condicionalidad](https://github.com/sandra-parra/UIA/wiki/Los-comparecientes-con-apertura-de-incidente-de-incumplimiento-de-r%C3%A9gimen-de-condicionalidad)|  |  |
-[Los comparecientes excluidos de la JEP](https://github.com/sandra-parra/UIA/wiki/Los-comparecientes-excluidos-de-la-JEP) |  |  |	
-[Los comparecientes que han sido llamados a versiones voluntarias](https://github.com/sandra-parra/UIA/wiki/Los-comparecientes-que-han-sido-llamados-a-versiones-voluntarias) |  |  |
-[Los comparecientes que tienen la calidad de excombatientes de las FARC EP](https://github.com/sandra-parra/UIA/wiki/Los-comparecientes-que-tienen-la-calidad-de-excombatientes-de-las-FARC-EP) |  |  |
-[VIVANTO](https://github.com/sandra-parra/UIA/wiki/VIVANTO) | | |
-[GÉNESIS](https://github.com/sandra-parra/UIA/wiki/G%C3%89NESIS) | | | 
-[ÓRDENES DE BATALLA](https://github.com/sandra-parra/UIA/wiki/%C3%93RDENES-DE-BATALLA)	| | | 
-[SIRDEC](https://github.com/sandra-parra/UIA/wiki/SIRDEC)| | | 
-[HOJAS DE VIDA](https://github.com/sandra-parra/UIA/wiki/HOJAS-DE-VIDA) |||
-[OACP](https://github.com/sandra-parra/UIA/wiki/OACP) |||
-[LAYNA](https://github.com/sandra-parra/UIA/wiki/LAYNA) |||
-[SIIJT](https://github.com/sandra-parra/UIA/wiki/SIIJT) |||
-[EL INFORME](https://github.com/sandra-parra/UIA/wiki/EL-INFORME) |||
-[INFORMACIÓN AWA](https://github.com/sandra-parra/UIA/wiki/INFORMACI%C3%93N-AWA) |||
-[SENTENCIAS DEL MINISTERIO DE DEFENSA](https://github.com/sandra-parra/UIA/wiki/SENTENCIAS-DEL-MINISTERIO-DE-DEFENSA) |||
-[COALICO](https://github.com/sandra-parra/UIA/wiki/COALICO) |||
-[SIEDCO](https://github.com/sandra-parra/UIA/wiki/SIEDCO) |||
-[ALISTAMIENTO FARC](https://github.com/sandra-parra/UIA/wiki/ALISTAMIENTO-FARC) |||
-[ALISTAMIENTO FUERZA PÚBLICA](https://github.com/sandra-parra/UIA/wiki/ALISTAMIENTO-FUERZA-P%C3%9ABLICA) |||
-[CNMH](https://github.com/sandra-parra/UIA/wiki/CNMH) |||
-[CONSULTA DE CENSO INDÍGENA DEL MINISTERIO DEL INTERIOR – DIRECCIÓN DE ASUNTOS INDÍGENAS](https://github.com/sandra-parra/UIA/wiki/CONSULTA-DE-CENSO-IND%C3%8DGENA-DEL-MINISTERIO-DEL-INTERIOR-%E2%80%93-DIRECCI%C3%93N-DE-ASUNTOS-IND%C3%8DGENAS) |||
-[BASES DE DATOS DE ABIGEATO DE LA POLICÍA](https://github.com/sandra-parra/UIA/wiki/BASES-DE-DATOS-DE-ABIGEATO-DE-LA-POLIC%C3%8DA) |||
-[OBSERVATORIO DEL DELITO](https://github.com/sandra-parra/UIA/wiki/OBSERVATORIO-DEL-DELITO) |||
-[BASE DE DATOS UNICA AFILIADOS AL SGSSS- ADRES](https://github.com/sandra-parra/UIA/wiki/BASE-DE-DATOS-UNICA-AFILIADOS-AL-SGSSS--ADRES) |||
-[OBSERVATORIO DE MEMORIA Y CONFLICTO DEL CNMH](https://github.com/sandra-parra/UIA/wiki/OBSERVATORIO-DE-MEMORIA-Y-CONFLICTO-DEL-CNMH) |||
-[INSUMOS CASOS GRANCE](https://github.com/sandra-parra/UIA/wiki/INSUMOS-CASOS-GRANCE) |||
+[1. Los comparecientes con apertura de incidente de incumplimiento de régimen de condicionalidad](https://github.com/sandra-parra/UIA/wiki/Los-comparecientes-con-apertura-de-incidente-de-incumplimiento-de-r%C3%A9gimen-de-condicionalidad)|  |  |
+[2. Los comparecientes excluidos de la JEP](https://github.com/sandra-parra/UIA/wiki/Los-comparecientes-excluidos-de-la-JEP) |  |  |	
+[3. Los comparecientes que han sido llamados a versiones voluntarias](https://github.com/sandra-parra/UIA/wiki/Los-comparecientes-que-han-sido-llamados-a-versiones-voluntarias) |  |  |
+[4. Los comparecientes que tienen la calidad de excombatientes de las FARC EP](https://github.com/sandra-parra/UIA/wiki/Los-comparecientes-que-tienen-la-calidad-de-excombatientes-de-las-FARC-EP) |  |  |
+[5. VIVANTO](https://github.com/sandra-parra/UIA/wiki/VIVANTO) | | |
+[6. GÉNESIS](https://github.com/sandra-parra/UIA/wiki/G%C3%89NESIS) | | | 
+[7. ÓRDENES DE BATALLA](https://github.com/sandra-parra/UIA/wiki/%C3%93RDENES-DE-BATALLA)	| | | 
+[8. SIRDEC](https://github.com/sandra-parra/UIA/wiki/SIRDEC)| | | 
+[9. HOJAS DE VIDA](https://github.com/sandra-parra/UIA/wiki/HOJAS-DE-VIDA) |||
+[10. OACP](https://github.com/sandra-parra/UIA/wiki/OACP) |||
+[11. LAYNA](https://github.com/sandra-parra/UIA/wiki/LAYNA) |||
+[12. SIIJT](https://github.com/sandra-parra/UIA/wiki/SIIJT) |||
+[13. EL INFORME](https://github.com/sandra-parra/UIA/wiki/EL-INFORME) |||
+[14. INFORMACIÓN AWA](https://github.com/sandra-parra/UIA/wiki/INFORMACI%C3%93N-AWA) |||
+[15. SENTENCIAS DEL MINISTERIO DE DEFENSA](https://github.com/sandra-parra/UIA/wiki/SENTENCIAS-DEL-MINISTERIO-DE-DEFENSA) |||
+[16. COALICO](https://github.com/sandra-parra/UIA/wiki/COALICO) |||
+[17. SIEDCO](https://github.com/sandra-parra/UIA/wiki/SIEDCO) |||
+[18. ALISTAMIENTO FARC](https://github.com/sandra-parra/UIA/wiki/ALISTAMIENTO-FARC) |||
+[19. ALISTAMIENTO FUERZA PÚBLICA](https://github.com/sandra-parra/UIA/wiki/ALISTAMIENTO-FUERZA-P%C3%9ABLICA) |||
+[20. CNMH](https://github.com/sandra-parra/UIA/wiki/CNMH) |||
+[21. CONSULTA DE CENSO INDÍGENA DEL MINISTERIO DEL INTERIOR – DIRECCIÓN DE ASUNTOS INDÍGENAS](https://github.com/sandra-parra/UIA/wiki/CONSULTA-DE-CENSO-IND%C3%8DGENA-DEL-MINISTERIO-DEL-INTERIOR-%E2%80%93-DIRECCI%C3%93N-DE-ASUNTOS-IND%C3%8DGENAS) |||
+[22. BASES DE DATOS DE ABIGEATO DE LA POLICÍA](https://github.com/sandra-parra/UIA/wiki/BASES-DE-DATOS-DE-ABIGEATO-DE-LA-POLIC%C3%8DA) |||
+[23. OBSERVATORIO DEL DELITO](https://github.com/sandra-parra/UIA/wiki/OBSERVATORIO-DEL-DELITO) |||
+[24. BASE DE DATOS UNICA AFILIADOS AL SGSSS- ADRES](https://github.com/sandra-parra/UIA/wiki/BASE-DE-DATOS-UNICA-AFILIADOS-AL-SGSSS--ADRES) |||
+[25. OBSERVATORIO DE MEMORIA Y CONFLICTO DEL CNMH](https://github.com/sandra-parra/UIA/wiki/OBSERVATORIO-DE-MEMORIA-Y-CONFLICTO-DEL-CNMH) |||
+[26. INSUMOS CASOS GRANCE](https://github.com/sandra-parra/UIA/wiki/INSUMOS-CASOS-GRANCE) |||
