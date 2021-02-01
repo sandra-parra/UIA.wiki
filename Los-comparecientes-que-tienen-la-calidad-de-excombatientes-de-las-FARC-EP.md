@@ -31,7 +31,7 @@ Base de datos preliminar sobre los datos biográficos y de trayectoria criminal 
 
 **3.1. Entidad del sistema realiza la gestión de la base**: Jurisdicción Especial para la Paz (JEP) y especialmente del GRANCE.
 
-**3.2. Mecanismo técnico de la recepción de la información:** Se entregaron por correo electrónico del Dr. Juan David Velasco.
+**3.2. Mecanismo técnico de la recepción de la información:** Se entregaron por correo electrónico a las personas de GRANCE.
 
 
 
