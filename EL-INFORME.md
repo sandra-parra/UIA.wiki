@@ -3,11 +3,11 @@
 Nombre | Descripción |
 --------| --------|
 Ruta de acceso | https://elinforme.jep.gov.co/login|
-Perfiles de usuario del aplicativo:| Personas y hechos |
+Perfiles de usuario del aplicativo:| Personas y hechos. |
 Información : | Es un sistema que fue realizado por la secretaria ejecutiva y entregado al GRAI. |
 LAYNA, JEP-UIA. <br>Consultado el 19/02/2020 | EL INFORME, JEP-GRAI. <br>Consultado el 19/02/2020 |
 ¿Quiénes tienen acceso? | Usuarios: GRANCE|
-¿Cómo solicitarlo? | La gestión del acceso la  solicitan con Juan David Monsalve|
+¿Cómo solicitarlo? | La gestión del acceso la  solicitan con Juan David Monsalve.|
 Cita | EL INFORME-JEP-GRAI.URL: https://elinforme.jep.gov.co/  <br>Consultado el xx/xx/xxxx.|
 
 
