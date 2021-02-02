@@ -9,3 +9,5 @@ Nombre | Descripción |
 |Medio de obtención | https://conti.jep.gov.co/mercurio/index.jsp |
 |Descripción de la fuente | El sistema de gestión documental Conti permite: <br> -	Facilitar la gestión de documentos <br>-	Acceder fácilmente a la información mediante un sistema de búsqueda avanzada <br>-	Garantizar seguridad y control de la información <br>-	Salvaguardar la memoria judicial y documental <br>-	Generar informes de gestión <br>-	Verificar la trazabilidad de los documentos <br>-	Normalizar los flujos y ciclo de vida documental <br>-	Integrarse con los otros sistemas de gestión de la JEP |
 |Cita | Sistema de gestión documental Conti-JEP, bajo el radicado (XXXX) de fecha (xxx). |
+
+[Regresar](https://github.com/sandra-parra/UIA/wiki)
