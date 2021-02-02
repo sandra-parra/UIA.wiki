@@ -50,10 +50,9 @@ Nombre | Responsable  | Transición |
 [24. BASE DE DATOS UNICA AFILIADOS AL SGSSS- ADRES](https://github.com/sandra-parra/UIA/wiki/BASE-DE-DATOS-UNICA-AFILIADOS-AL-SGSSS--ADRES) |||
 [25. OBSERVATORIO DE MEMORIA Y CONFLICTO DEL CNMH](https://github.com/sandra-parra/UIA/wiki/OBSERVATORIO-DE-MEMORIA-Y-CONFLICTO-DEL-CNMH) |||
 [26. INSUMOS CASOS GRANCE](https://github.com/sandra-parra/UIA/wiki/INSUMOS-CASOS-GRANCE) |||
-|27. UARIV |  |  |
+|27. CONTI |||
 |28. CONTI |||
-|29. CONTI |||
-|30. SPOA |||
-|31. SIJUF |||
-|32. LEGALI |||
+|29. SPOA |||
+|30. SIJUF |||
+|31. LEGALI |||
 
