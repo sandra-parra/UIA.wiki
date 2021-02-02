@@ -9,6 +9,6 @@ Medio de obtención | |
 Contenido de la carpeta en repositorio: | ORGANIZACIÓN <br>EFECTIVOS <br>CAPACIDAD ARMAMENTISTICA <br>POLÍTICAS Y PLANES <br>CAPACIDAD DE OPERACIÓN  <br>OPERACIONES DE CONNOTACIÓN |
 Quienes Tienen acceso |GRANCE |
 Como solicitarlo | La gestión del acceso la  solicitan con Juan David Monsalve |
-Cita ||
+Cita |Medio de obtención y cita. (Maria Patricia Mesa oficio).|
 
 [Regresar](https://github.com/sandra-parra/UIA/wiki)
