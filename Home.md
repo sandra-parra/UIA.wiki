@@ -8,14 +8,14 @@ La Unidad es el órgano rector de la JEP en materia de policía judicial y colab
 
 
 
-El propósito de esta wiki es documentar el estado actual de las bases de datos usadas para este proyecto. Usaremos los siguientes criterios:
+El propósito de esta wiki es documentar el estado actual de las bases de datos usadas para este labor. Usaremos los siguientes criterios:
 <br>
 1. Descripción del contenido de información de cada conjunto de datos. 
 2. Diccionario de datos asociado en caso que exista.
 3. Estado actual de la gestión para las bases que lo requieran
 4. Entidad del sistema realiza la gestión de la base.
-5. Mecanismo técnico de la recepción de la información.
-6. Mecanismo jurídico de la recepción de la información. 
+5. Mecanísmo técnico de la recepción de la información.
+6. Mecanísmo jurídico de la recepción de la información. 
 7. Metodología de recolección de los datos.
 8. Periodo de tiempo reflejado en la base
 9. Cita
