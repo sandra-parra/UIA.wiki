@@ -59,4 +59,4 @@ Nombre | Responsable  | Transición |
 |30. LEGALI |GRANCE||
 |31. CINEP |GRANCE||
 |32. UARIV |GRANCE||
-
+|33. Sistema de monitoreo de Riesgos de la Unidad de Investigación y Acusación|GRANCE||
