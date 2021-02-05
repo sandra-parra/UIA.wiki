@@ -14,7 +14,7 @@ El propósito de este sitio es documentar el estado actual de las bases de datos
 2. Información de la gestión de la base. 
 3. Información de la base. 
 4. Mecanismo jurídico de la recepción de la información.
-5. Ruta de acceso a la bases de datos, plataforma o sistema.
+5. Ruta de acceso a la base de datos, plataforma o sistema.
 6. Qué grupos de la Unidad de Investigación y Acusación tienen acceso. 
 7. Cómo solicitar el acceso bases de datos, plataforma o sistema.
 8. Cómo solicitar una consulta.
