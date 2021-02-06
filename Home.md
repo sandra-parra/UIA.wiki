@@ -31,7 +31,7 @@ Nombre | Responsable  | Transición |
 [2. Los comparecientes excluidos de la JEP](https://github.com/sandra-parra/UIA/wiki/Los-comparecientes-excluidos-de-la-JEP) |  GRANCE| |	
 [3. Los comparecientes que han sido llamados a versiones voluntarias](https://github.com/sandra-parra/UIA/wiki/Los-comparecientes-que-han-sido-llamados-a-versiones-voluntarias) |GRANCE  |  |
 [4. Los comparecientes que tienen la calidad de excombatientes de las FARC EP](https://github.com/sandra-parra/UIA/wiki/Los-comparecientes-que-tienen-la-calidad-de-excombatientes-de-las-FARC-EP) | GRANCE |  |
-[5. VIVANTO](https://github.com/sandra-parra/UIA/wiki/VIVANTO---UARIV) | GRANCE| |
+[5. VIVANTO](https://github.com/sandra-parra/UIA/wiki/VIVANTO) | GRANCE| |
 [6. GÉNESIS](https://github.com/sandra-parra/UIA/wiki/G%C3%89NESIS) |GRANCE | | 
 [7. ÓRDENES DE BATALLA](https://github.com/sandra-parra/UIA/wiki/%C3%93RDENES-DE-BATALLA)	| GRANCE| | 
 [8. SIRDEC](https://github.com/sandra-parra/UIA/wiki/SIRDEC)| GRANCE| | 
