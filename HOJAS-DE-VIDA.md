@@ -1,15 +1,28 @@
 [![](https://github.com/sandra-parra/UIA/blob/wikis/wiki_images/Logo%20JEP%20-%20Unidad%20de%20investigacio%CC%81n%20y%20acusacio%CC%81n%20(azul)10cm.png)](https://github.com/sandra-parra/UIA/wiki)
 ## HOJAS DE VIDA
-Nombre | Descripción |
---------| -----------|
-Ruta de acceso | \\172.17.50.101\UIA\GRANCE\FARC-EPZ:\ORDENES DE BATALLA\base de datos |
-Formato de la información | Repositorio 785 Archivos (aproximadamente según Windows ) |
-Usuarios de acceso |GRANCE|
-Medio de obtención |Órdenes de batalla allegadas por el Despacho del Fiscal ante Sala Mauricio Aguirre Patiño mediante oficio nro. 176 radicado: 20192000063863 del 4 de marzo de 2019. |
-Documento Soporte del medio de obtención | \\172.17.50.101\UIA\GRANCE\TRABAJO INTERNO\OFICIOS DE REMISIÓN AL GRANCE DE FUENTES\Ordenes de Batalla.pdf <br>Órdenes de batalla y hojas de vida allegadas por el Despacho del Fiscal ante Sala Mauricio Aguirre Patiño mediante oficio nro. 176 radicado: 20192000063863 del 4 de marzo de 2019. <br>\\172.17.50.101\UIA\GRANCE\TRABAJO INTERNO\OFICIOS DE REMISIÓN AL GRANCE DE FUENTES\Codigo HASH Mauricio Aguirre CUADRO.docx |
-¿Quiénes tienen acceso? | GRANCE |
-¿Cómo solicitarlo? |La gestión del acceso la  solicitan con Juan David Monsalve |
-Cita | Hojas de Vida Bloque Oriental (o el que corresponda) de la FARC-EP, obtenidas de Fiscalía General de la Nación archivos allegado por el Despacho del Fiscal ante Sala Mauricio Aguirre Patiño mediante Oficio Nro. 176  radicado: 20192000063863 del 4 de marzo de 2019.   Hoja de vida de XXX (persona que perteneció a las FARC EP) |
+|**NOMBRE**|**DESCRIPCIÓN**|
+|----------|---------------|
+|Nombre de la base de datos| HOJAS DE VIDA|
+|Descripción del contenido de información de cada conjunto de datos|  |
+|Información de la gestión de la base. <br> Entidad responsable de la base de datos, sistema o plataforma. |**Mecanismo entrega:** Se entregaron por correo electrónico a las personas de GRANCE. <br>**Documento soporte de entrega(ruta)**:   <br>**Fecha de entrega:**   |
+|Información de la base | **Formato:** Repositorio 785 Archivos (aproximadamente según Windows)  <br>**Frecuencia de actualización:** Mensual. <br>**Diccionario de datos:**   <br>**Metodologia de recolección de los datos:**    <br>**Periodo de tiempo reflejado en la base:**        <br>**Tamaño del archivo:**     |
+|Mecanismo jurídico de la recepción de la información | La recepción de información que se registra mediante la presente acta se efectúa bajo las siguientes condiciones: <br><br> **Uso:** Los informes serán los relacionados con examinar la pertenencia del solicitante a un actor armado legal o ilegal, para lo cual se procede a la verificación y contratación de la información suministrada en entrevistas, piezas procesales o demás documentos adjuntos a la solicitud, con las bases de datos que contengan información pública reservada, pública clasificada o pública con la que cuente el GRANCE.<br><br>**Protección de datos personales:** Tratamiento integral y confidencial de la información Ley 1581 de 2012 de protección de datos personales. Ley 1712 de 2014 del derecho al acceso a la información pública nacional. Ley 1266 de 2008 de Habeas data. <br><br>**Autorización expresa, libre e informada:** El aportante de información, autoriza el uso de la información según las condiciones antes descritas, por parte de la Jurisdicción Especial para la Paz (JEP) y especialmente del GRANCE y garantiza la información de terceros cuenta con la respectiva autorización de uso, cuando así se requiere, especialmente en lo relacionado con datos personales. <br><br>**Confidencialidad:**  En los casos de información calificada como pública clasificada, la JEP y especialmente el organizó de GRANCE brindará el tratamiento de la misma, para su acceso y uso por parte de los funcionarios y contratistas de las dependencias o personas autorizadas, así como para su posible difusión, en los términos en los que se pacten con el aportante y en concordancia con lo dispuesto en la Ley 1581 de 2012, en los casos señalados como de acceso Público Clasificado. Garantizar la seguridad y protección de datos de la información que gestione el grupo. <br><br>**Derechos de autor:** El aportante de información autoriza a la JEP y especialmente a GRANCE a usar, para los fines de su mandato, obras protegidas por derechos de propiedad intelectual, sin reconocimiento de derechos patrimoniales, ni contraprestación alguna.|
+|Ruta de acceso a la bases de datos, plataforma o sistema | \\172.17.50.101\UIA\GRANCE\FARC-EPZ:\ORDENES DE BATALLA\base de datos|
+|Qué grupos de la Unidad de Investigación y Acusación tienen acceso| A través del GRANCE  |
+|Cómo solicitar el acceso bases de datos, plataforma o sistema  | A través del GRANCE  |
+|Cómo se cita el acceso bases de datos, plataforma o sistema | Hojas de Vida Bloque Oriental (o el que corresponda) de la FARC-EP, obtenidas de Fiscalía General de la Nación archivos allegado por el Despacho del Fiscal ante Sala Mauricio Aguirre Patiño mediante Oficio Nro. 176 radicado: 20192000063863 del 4 de marzo de 2019. Hoja de vida de XXX (persona que perteneció a las FARC EP)|
+
 
 
 [Regresar](https://github.com/sandra-parra/UIA/wiki)
+
+
+
+***
+
+
+1.Medio de obtención : <BR> Órdenes de batalla allegadas por el Despacho del Fiscal ante Sala Mauricio Aguirre Patiño mediante oficio nro. 176 radicado: 20192000063863 del 4 de marzo de 2019.
+
+2. Documento Soporte del medio de obtención: <BR> \\172.17.50.101\UIA\GRANCE\TRABAJO INTERNO\OFICIOS DE REMISIÓN AL GRANCE DE FUENTES\Ordenes de Batalla.pdf
+Órdenes de batalla y hojas de vida allegadas por el Despacho del Fiscal ante Sala Mauricio Aguirre Patiño mediante oficio nro. 176 radicado: 20192000063863 del 4 de marzo de 2019.
+\172.17.50.101\UIA\GRANCE\TRABAJO INTERNO\OFICIOS DE REMISIÓN AL GRANCE DE FUENTES\Codigo HASH Mauricio Aguirre CUADRO.docx
