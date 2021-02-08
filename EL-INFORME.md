@@ -10,8 +10,7 @@
 |Ruta de acceso a la bases de datos, plataforma o sistema | https://elinforme.jep.gov.co/login|
 |Qué grupos de la Unidad de Investigación y Acusación tienen acceso| A través del GRANCE  |
 |Cómo solicitar el acceso bases de datos, plataforma o sistema  | A través del GRANCE  |
-|Cómo se cita el acceso bases de datos, plataforma o sistema | EL INFORME-JEP-GRAI.URL: https://elinforme.jep.gov.co/
-Consultado el xx/xx/xxxx.|
+|Cómo se cita el acceso bases de datos, plataforma o sistema | EL INFORME-JEP-GRAI.URL: https://elinforme.jep.gov.co/ <BR>Consultado el xx/xx/xxxx.|
 
 
 
