@@ -55,7 +55,7 @@ Nombre | Responsable  | Transición |
 [26. INSUMOS CASOS GRANCE](https://github.com/sandra-parra/UIA/wiki/INSUMOS-CASOS-GRANCE) |GRANCE||
 |[27. CONTI](https://github.com/sandra-parra/UIA/wiki/CONTI) |GRANCE||
 |[28. SPOA](https://github.com/sandra-parra/UIA/wiki/SPOA) |GRANCE||
-|29. SIJUF |GRANCE||
+|[29. SIJUF](https://github.com/sandra-parra/UIA/wiki/SIJUF) |GRANCE||
 |30. LEGALI |GRANCE||
 |31. CINEP |GRANCE||
 |32. UARIV |GRANCE||
