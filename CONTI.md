@@ -21,9 +21,8 @@
 ***
 
 1. QUÉ ES: 
-<BR>
-CONTI es un proyecto de gestión electrónica de documentos y administración de contenidos implementado y/o derivado del sistema de gestión documental MERCURIO ECM 7.0 de propiedad intelectual de la empresa ServiSoft S.A.
+<BR>CONTI es un proyecto de gestión electrónica de documentos y administración de contenidos implementado y/o derivado del sistema de gestión documental MERCURIO ECM 7.0 de propiedad intelectual de la empresa ServiSoft S.A.
+
 
 2.  Medio de obtención:
-<BR>
-https://conti.jep.gov.co/mercurio/index.jsp
+<BR>https://conti.jep.gov.co/mercurio/index.jsp
