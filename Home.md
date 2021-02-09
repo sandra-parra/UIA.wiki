@@ -58,5 +58,5 @@ Nombre | Responsable  | Transición |
 |[29. SIJUF](https://github.com/sandra-parra/UIA/wiki/SIJUF) |GRANCE||
 |[30. LEGALI](https://github.com/sandra-parra/UIA/wiki/LEGALI) |GRANCE||
 |[31. CINEP](https://github.com/sandra-parra/UIA/wiki/CINEP) |GRANCE||
-|32. UARIV |GRANCE||
+|[32. UARIV](https://github.com/sandra-parra/UIA/wiki/UARIV) |GRANCE||
 |[33. Sistema de monitoreo de Riesgos de la Unidad de Investigación y Acusación](https://github.com/sandra-parra/UIA/wiki/Sistema-de-monitoreo-de-Riesgos-de-la-Unidad-de-Investigaci%C3%B3n-y-Acusaci%C3%B3n)|GRANCE||
