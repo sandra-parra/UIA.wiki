@@ -3,7 +3,7 @@
 
 |**NOMBRE**|**DESCRIPCIÓN**|
 |----------|---------------|
-|Nombre de la base de datos| |
+|Nombre de la base de datos|OBSERVATORIO DEL DELITO |
 |Descripción del contenido de información de cada conjunto de datos| Contiene información relacionada con los delitos de: homicidio, homicidio en accidente tránsito, lesiones en accidente de tránsito, lesiones personales, hurto a comercio, hurto de automotores, hurto a personas, hurto a residencias, hurto de motocicletas, piratería terrestre, Hurto a cabezas de ganado (abigeato), hurto a entidades financieras, terrorismo, delitos sexuales, violencia intrafamiliar y amenazas. <br>La información se encuentra desagregada por: fecha, departamento, municipio, delito, día, hora, barrio, zona, clase de sitio, arma empleada, móvil del agresor, móvil víctima, código DANE y cantidad. Adicionalmente, se puede descargar en formato excel por años y delitos específicos. |
 |Información de la gestión de la base. <br> Entidad responsable de la base de datos, sistema o plataforma. |**Mecanismo entrega:** Se entregaron por correo electrónico a las personas de GRANCE. <br>**Documento soporte de entrega(ruta)**:   <br>**Fecha de entrega:**   |
 |Información de la base | **Formato:**   <br>**Frecuencia de actualización:** Mensual. <br>**Diccionario de datos:**   <br>**Metodologia de recolección de los datos:**    <br>**Periodo de tiempo reflejado en la base:**        <br>**Tamaño del archivo:**     |
