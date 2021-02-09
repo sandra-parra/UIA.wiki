@@ -28,9 +28,9 @@ El propósito de este sitio es documentar el estado actual de las bases de datos
 Nombre | Responsable  | Transición |
 ---|---|---|	
 [1. Los comparecientes con apertura de incidente de incumplimiento de régimen de condicionalidad](https://github.com/sandra-parra/UIA/wiki/Los-comparecientes-con-apertura-de-incidente-de-incumplimiento-de-r%C3%A9gimen-de-condicionalidad)| GRANCE |  |
-[2. Los comparecientes excluidos de la JEP](https://github.com/sandra-parra/UIA/wiki/Los-comparecientes-excluidos-de-la-JEP) |  GRANCE| |	
-[3. Los comparecientes que han sido llamados a versiones voluntarias](https://github.com/sandra-parra/UIA/wiki/Los-comparecientes-que-han-sido-llamados-a-versiones-voluntarias) |GRANCE  |  |
-[4. Los comparecientes que tienen la calidad de excombatientes de las FARC EP](https://github.com/sandra-parra/UIA/wiki/Los-comparecientes-que-tienen-la-calidad-de-excombatientes-de-las-FARC-EP) | GRANCE |  |
+[2. Los comparecientes excluidos de la JEP](https://github.com/sandra-parra/UIA/wiki/02.-Los-comparecientes-excluidos-de-la-JEP) |  GRANCE| |	
+[3. Los comparecientes que han sido llamados a versiones voluntarias](https://github.com/sandra-parra/UIA/wiki/03.-Los-comparecientes-que-han-sido-llamados-a-versiones-voluntarias) |GRANCE  |  |
+[4. Los comparecientes que tienen la calidad de excombatientes de las FARC EP](https://github.com/sandra-parra/UIA/wiki/01.-Los-comparecientes-que-tienen-la-calidad-de-excombatientes-de-las-FARC-EP) | GRANCE |  |
 [5. VIVANTO](https://github.com/sandra-parra/UIA/wiki/VIVANTO) | GRANCE| |
 [6. GÉNESIS](https://github.com/sandra-parra/UIA/wiki/G%C3%89NESIS) |GRANCE | | 
 [7. ÓRDENES DE BATALLA](https://github.com/sandra-parra/UIA/wiki/%C3%93RDENES-DE-BATALLA)	| GRANCE| | 
