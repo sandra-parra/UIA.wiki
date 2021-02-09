@@ -27,36 +27,36 @@ El propósito de este sitio es documentar el estado actual de las bases de datos
 
 Nombre | Responsable  | Transición |
 ---|---|---|	
-[1. Los comparecientes con apertura de incidente de incumplimiento de régimen de condicionalidad](https://github.com/sandra-parra/UIA/wiki/Los-comparecientes-con-apertura-de-incidente-de-incumplimiento-de-r%C3%A9gimen-de-condicionalidad)| GRANCE |  |
+[1. Los comparecientes con apertura de incidente de incumplimiento de régimen de condicionalidad](https://github.com/sandra-parra/UIA/wiki/01.-Los-comparecientes-con-apertura-de-incidente-de-incumplimiento-de-r%C3%A9gimen-de-condicionalidad)| GRANCE |  |
 [2. Los comparecientes excluidos de la JEP](https://github.com/sandra-parra/UIA/wiki/02.-Los-comparecientes-excluidos-de-la-JEP) |  GRANCE| |	
 [3. Los comparecientes que han sido llamados a versiones voluntarias](https://github.com/sandra-parra/UIA/wiki/03.-Los-comparecientes-que-han-sido-llamados-a-versiones-voluntarias) |GRANCE  |  |
-[4. Los comparecientes que tienen la calidad de excombatientes de las FARC EP](https://github.com/sandra-parra/UIA/wiki/01.-Los-comparecientes-que-tienen-la-calidad-de-excombatientes-de-las-FARC-EP) | GRANCE |  |
-[5. VIVANTO](https://github.com/sandra-parra/UIA/wiki/VIVANTO) | GRANCE| |
-[6. GÉNESIS](https://github.com/sandra-parra/UIA/wiki/G%C3%89NESIS) |GRANCE | | 
-[7. ÓRDENES DE BATALLA](https://github.com/sandra-parra/UIA/wiki/%C3%93RDENES-DE-BATALLA)	| GRANCE| | 
-[8. SIRDEC](https://github.com/sandra-parra/UIA/wiki/SIRDEC)| GRANCE| | 
-[9. HOJAS DE VIDA](https://github.com/sandra-parra/UIA/wiki/HOJAS-DE-VIDA) |GRANCE||
-[10. OACP](https://github.com/sandra-parra/UIA/wiki/OACP) |GRANCE||
-[11. LAYNA](https://github.com/sandra-parra/UIA/wiki/LAYNA) |GRANCE||
-[12. SIIJT](https://github.com/sandra-parra/UIA/wiki/SIIJT) |GRANCE||
-[13. EL INFORME](https://github.com/sandra-parra/UIA/wiki/EL-INFORME) |GRANCE||
-[14. INFORMACIÓN AWA](https://github.com/sandra-parra/UIA/wiki/INFORMACI%C3%93N-AWA) |GRANCE||
-[15. SENTENCIAS DEL MINISTERIO DE DEFENSA](https://github.com/sandra-parra/UIA/wiki/SENTENCIAS-DEL-MINISTERIO-DE-DEFENSA) |GRANCE||
-[16. COALICO](https://github.com/sandra-parra/UIA/wiki/COALICO) |GRANCE||
-[17. SIEDCO](https://github.com/sandra-parra/UIA/wiki/SIEDCO) |GRANCE||
-[18. ALISTAMIENTO FARC](https://github.com/sandra-parra/UIA/wiki/ALISTAMIENTO-FARC) |GRANCE||
-[19. ALISTAMIENTO FUERZA PÚBLICA](https://github.com/sandra-parra/UIA/wiki/ALISTAMIENTO-FUERZA-P%C3%9ABLICA) |GRANCE||
-[20. CNMH](https://github.com/sandra-parra/UIA/wiki/CNMH) |GRANCE||
-[21. CONSULTA DE CENSO INDÍGENA DEL MINISTERIO DEL INTERIOR – DIRECCIÓN DE ASUNTOS INDÍGENAS](https://github.com/sandra-parra/UIA/wiki/CONSULTA-DE-CENSO-IND%C3%8DGENA-DEL-MINISTERIO-DEL-INTERIOR-%E2%80%93-DIRECCI%C3%93N-DE-ASUNTOS-IND%C3%8DGENAS) |GRANCE||
-[22. BASES DE DATOS DE ABIGEATO DE LA POLICÍA](https://github.com/sandra-parra/UIA/wiki/BASES-DE-DATOS-DE-ABIGEATO-DE-LA-POLIC%C3%8DA) |GRANCE||
-[23. OBSERVATORIO DEL DELITO](https://github.com/sandra-parra/UIA/wiki/OBSERVATORIO-DEL-DELITO) |GRANCE||
-[24. BASE DE DATOS UNICA AFILIADOS AL SGSSS- ADRES](https://github.com/sandra-parra/UIA/wiki/BASE-DE-DATOS-UNICA-AFILIADOS-AL-SGSSS--ADRES) |GRANCE||
-[25. OBSERVATORIO DE MEMORIA Y CONFLICTO DEL CNMH](https://github.com/sandra-parra/UIA/wiki/OBSERVATORIO-DE-MEMORIA-Y-CONFLICTO-DEL-CNMH) |GRANCE||
-[26. INSUMOS CASOS GRANCE](https://github.com/sandra-parra/UIA/wiki/INSUMOS-CASOS-GRANCE) |GRANCE||
-|[27. CONTI](https://github.com/sandra-parra/UIA/wiki/CONTI) |GRANCE||
-|[28. SPOA](https://github.com/sandra-parra/UIA/wiki/SPOA) |GRANCE||
-|[29. SIJUF](https://github.com/sandra-parra/UIA/wiki/SIJUF) |GRANCE||
-|[30. LEGALI](https://github.com/sandra-parra/UIA/wiki/LEGALI) |GRANCE||
-|[31. CINEP](https://github.com/sandra-parra/UIA/wiki/CINEP) |GRANCE||
-|[32. UARIV](https://github.com/sandra-parra/UIA/wiki/UARIV) |GRANCE||
-|[33. Sistema de monitoreo de Riesgos de la Unidad de Investigación y Acusación](https://github.com/sandra-parra/UIA/wiki/Sistema-de-monitoreo-de-Riesgos-de-la-Unidad-de-Investigaci%C3%B3n-y-Acusaci%C3%B3n)|GRANCE||
+[4. Los comparecientes que tienen la calidad de excombatientes de las FARC EP](https://github.com/sandra-parra/UIA/wiki/04.-Los-comparecientes-que-tienen-la-calidad-de-excombatientes-de-las-FARC-EP) | GRANCE |  |
+[5. VIVANTO](https://github.com/sandra-parra/UIA/wiki/05.-VIVANTO) | GRANCE| |
+[6. GÉNESIS](https://github.com/sandra-parra/UIA/wiki/06.-G%C3%89NESIS) |GRANCE | | 
+[7. ÓRDENES DE BATALLA](https://github.com/sandra-parra/UIA/wiki/07.-%C3%93RDENES-DE-BATALLA)	| GRANCE| | 
+[8. SIRDEC](https://github.com/sandra-parra/UIA/wiki/08.-SIRDEC)| GRANCE| | 
+[9. HOJAS DE VIDA](https://github.com/sandra-parra/UIA/wiki/09.-HOJAS-DE-VIDA) |GRANCE||
+[10. OACP](https://github.com/sandra-parra/UIA/wiki/10.-OACP) |GRANCE||
+[11. LAYNA](https://github.com/sandra-parra/UIA/wiki/11.-LAYNA) |GRANCE||
+[12. SIIJT](https://github.com/sandra-parra/UIA/wiki/12.-SIIJT) |GRANCE||
+[13. EL INFORME](https://github.com/sandra-parra/UIA/wiki/13.-EL-INFORME) |GRANCE||
+[14. INFORMACIÓN AWA](https://github.com/sandra-parra/UIA/wiki/14.-INFORMACI%C3%93N-AWA) |GRANCE||
+[15. SENTENCIAS DEL MINISTERIO DE DEFENSA](https://github.com/sandra-parra/UIA/wiki/15.-SENTENCIAS-DEL-MINISTERIO-DE-DEFENSA) |GRANCE||
+[16. COALICO](https://github.com/sandra-parra/UIA/wiki/16.-COALICO) |GRANCE||
+[17. SIEDCO](https://github.com/sandra-parra/UIA/wiki/17.-SIEDCO) |GRANCE||
+[18. ALISTAMIENTO FARC](https://github.com/sandra-parra/UIA/wiki/18.-ALISTAMIENTO-FARC) |GRANCE||
+[19. ALISTAMIENTO FUERZA PÚBLICA](https://github.com/sandra-parra/UIA/wiki/19.-ALISTAMIENTO-FUERZA-P%C3%9ABLICA) |GRANCE||
+[20. CNMH](https://github.com/sandra-parra/UIA/wiki/20.-CNMH) |GRANCE||
+[21. CONSULTA DE CENSO INDÍGENA DEL MINISTERIO DEL INTERIOR – DIRECCIÓN DE ASUNTOS INDÍGENAS](https://github.com/sandra-parra/UIA/wiki/21.-CONSULTA-DE-CENSO-IND%C3%8DGENA-DEL-MINISTERIO-DEL-INTERIOR-%E2%80%93-DIRECCI%C3%93N-DE-ASUNTOS-IND%C3%8DGENAS) |GRANCE||
+[22. BASES DE DATOS DE ABIGEATO DE LA POLICÍA](https://github.com/sandra-parra/UIA/wiki/22.-BASES-DE-DATOS-DE-ABIGEATO-DE-LA-POLIC%C3%8DA) |GRANCE||
+[23. OBSERVATORIO DEL DELITO](https://github.com/sandra-parra/UIA/wiki/23.-OBSERVATORIO-DEL-DELITO) |GRANCE||
+[24. BASE DE DATOS UNICA AFILIADOS AL SGSSS- ADRES](https://github.com/sandra-parra/UIA/wiki/24.-BASE-DE-DATOS-UNICA-AFILIADOS-AL-SGSSS--ADRES) |GRANCE||
+[25. OBSERVATORIO DE MEMORIA Y CONFLICTO DEL CNMH](https://github.com/sandra-parra/UIA/wiki/25.-OBSERVATORIO-DE-MEMORIA-Y-CONFLICTO-DEL-CNMH) |GRANCE||
+[26. INSUMOS CASOS GRANCE](https://github.com/sandra-parra/UIA/wiki/26.-INSUMOS-CASOS-GRANCE) |GRANCE||
+|[27. CONTI](https://github.com/sandra-parra/UIA/wiki/27.-CONTI) |GRANCE||
+|[28. SPOA](https://github.com/sandra-parra/UIA/wiki/28.-SPOA) |GRANCE||
+|[29. SIJUF](https://github.com/sandra-parra/UIA/wiki/29.-SIJUF) |GRANCE||
+|[30. LEGALI](https://github.com/sandra-parra/UIA/wiki/30.-LEGALI) |GRANCE||
+|[31. CINEP](https://github.com/sandra-parra/UIA/wiki/31.-CINEP) |GRANCE||
+|[32. UARIV](https://github.com/sandra-parra/UIA/wiki/32.-UARIV) |GRANCE||
+|[33. Sistema de monitoreo de Riesgos de la Unidad de Investigación y Acusación](https://github.com/sandra-parra/UIA/wiki/33.-Sistema-de-monitoreo-de-Riesgos-de-la-Unidad-de-Investigaci%C3%B3n-y-Acusaci%C3%B3n)|GRANCE||
