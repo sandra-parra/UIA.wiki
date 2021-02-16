@@ -32,7 +32,7 @@ Nombre | Responsable  | Transición |
 [3. Los comparecientes que han sido llamados a versiones voluntarias](https://github.com/sandra-parra/UIA/wiki/03.-Los-comparecientes-que-han-sido-llamados-a-versiones-voluntarias) |EIDORA  |  |
 [4. Los comparecientes que tienen la calidad de excombatientes de las FARC EP](https://github.com/sandra-parra/UIA/wiki/04.-Los-comparecientes-que-tienen-la-calidad-de-excombatientes-de-las-FARC-EP) | EIDORA |  |
 [5. VIVANTO](https://github.com/sandra-parra/UIA/wiki/05.-VIVANTO) | GRANCE| |
-|6. VIVANTO Individual | GRANCE| |
+|[6. VIVANTO Individual](https://github.com/sandra-parra/UIA/wiki/06.-VIVANTO-Individual) | GRANCE| |
 |7. VIVANTO Linea Base | GRANCE| |
 [8. GÉNESIS](https://github.com/sandra-parra/UIA/wiki/08.-G%C3%89NESIS) |GRANCE | | 
 [9. ÓRDENES DE BATALLA](https://github.com/sandra-parra/UIA/wiki/09.-%C3%93RDENES-DE-BATALLA)	| GRANCE| | 
