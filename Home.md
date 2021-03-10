@@ -38,14 +38,14 @@ Nombre | Responsable  | Transición |
 [9. ÓRDENES DE BATALLA](https://github.com/sandra-parra/UIA/wiki/09.-%C3%93RDENES-DE-BATALLA)	| GRANCE| | 
 [10. SIRDEC Aplicativo](https://github.com/sandra-parra/UIA/wiki/10.-SIRDEC-Aplicativo)| GRANCE| | 
 [11. SIRDEC Base de datos](https://github.com/sandra-parra/UIA/wiki/11.-SIRDEC-Base-de-Datos)| GRANCE| | 
-[12. HOJAS DE VIDA](https://github.com/sandra-parra/UIA/wiki/11.-HOJAS-DE-VIDA) |GRANCE||
-[13. OACP](https://github.com/sandra-parra/UIA/wiki/12.-OACP) |GRANCE||
-[14. LAYNA](https://github.com/sandra-parra/UIA/wiki/13.-LAYNA) |GRANCE||
-[15. SIIJT](https://github.com/sandra-parra/UIA/wiki/14.-SIIJT) |GRANCE||
-[16. EL INFORME](https://github.com/sandra-parra/UIA/wiki/15.-EL-INFORME) |GRANCE||
-[17. INFORMACIÓN AWA](https://github.com/sandra-parra/UIA/wiki/16.-INFORMACI%C3%93N-AWA) |GRANCE||
-[18. SENTENCIAS DEL MINISTERIO DE DEFENSA](https://github.com/sandra-parra/UIA/wiki/17.-SENTENCIAS-DEL-MINISTERIO-DE-DEFENSA) |GRANCE||
-[19. COALICO](https://github.com/sandra-parra/UIA/wiki/18.-COALICO) |GRANCE||
+[12. HOJAS DE VIDA](https://github.com/sandra-parra/UIA/wiki/12.-HOJAS-DE-VIDA) |GRANCE||
+[13. OACP](https://github.com/sandra-parra/UIA/wiki/13.-OACP) |GRANCE||
+[14. LAYNA](https://github.com/sandra-parra/UIA/wiki/14.-LAYNA) |GRANCE||
+[15. SIIJT](https://github.com/sandra-parra/UIA/wiki/15.-SIIJT) |GRANCE||
+[16. EL INFORME](https://github.com/sandra-parra/UIA/wiki/16.-EL-INFORME) |GRANCE||
+[17. INFORMACIÓN AWA](https://github.com/sandra-parra/UIA/wiki/17.-INFORMACI%C3%93N-AWA) |GRANCE||
+[18. SENTENCIAS DEL MINISTERIO DE DEFENSA](https://github.com/sandra-parra/UIA/wiki/18.-SENTENCIAS-DEL-MINISTERIO-DE-DEFENSA) |GRANCE||
+[19. COALICO](https://github.com/sandra-parra/UIA/wiki/19.-COALICO) |GRANCE||
 [20. SIEDCO](https://github.com/sandra-parra/UIA/wiki/20.-SIEDCO) |GRANCE||
 [21. ALISTAMIENTO FARC](https://github.com/sandra-parra/UIA/wiki/21.-ALISTAMIENTO-FARC) |GRANCE||
 [22. ALISTAMIENTO FUERZA PÚBLICA](https://github.com/sandra-parra/UIA/wiki/22.-ALISTAMIENTO-FUERZA-P%C3%9ABLICA) |GRANCE||
