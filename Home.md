@@ -36,7 +36,7 @@ Nombre | Responsable  | Transición |
 [7. VIVANTO Linea Base](https://github.com/sandra-parra/UIA/wiki/07.-VIVANTO-Linea-Base) | GRANCE| |
 [8. GÉNESIS](https://github.com/sandra-parra/UIA/wiki/08.-G%C3%89NESIS) |GRANCE | | 
 [9. ÓRDENES DE BATALLA](https://github.com/sandra-parra/UIA/wiki/09.-%C3%93RDENES-DE-BATALLA)	| GRANCE| | 
-[10. SIRDEC](https://github.com/sandra-parra/UIA/wiki/10.-SIRDEC)| GRANCE| | 
+[10. SIRDEC Aplicativo](https://github.com/sandra-parra/UIA/wiki/10.-SIRDEC-Aplicativo)| GRANCE| | 
 [11. HOJAS DE VIDA](https://github.com/sandra-parra/UIA/wiki/11.-HOJAS-DE-VIDA) |GRANCE||
 [12. OACP](https://github.com/sandra-parra/UIA/wiki/12.-OACP) |GRANCE||
 [13. LAYNA](https://github.com/sandra-parra/UIA/wiki/13.-LAYNA) |GRANCE||
