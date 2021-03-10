@@ -56,7 +56,7 @@ Nombre | Responsable  | Transición |
 [27. BASE DE DATOS UNICA AFILIADOS AL SGSSS- ADRES](https://github.com/sandra-parra/UIA/wiki/26.-BASE-DE-DATOS-UNICA-AFILIADOS-AL-SGSSS--ADRES) |GRANCE||
 [28. OBSERVATORIO DE MEMORIA Y CONFLICTO DEL CNMH](https://github.com/sandra-parra/UIA/wiki/27.-OBSERVATORIO-DE-MEMORIA-Y-CONFLICTO-DEL-CNMH) |GRANCE||
 [29. INSUMOS CASOS GRANCE](https://github.com/sandra-parra/UIA/wiki/28.-INSUMOS-CASOS-GRANCE) |GRANCE||
-|[30. CONTI](https://github.com/sandra-parra/UIA/wiki/29.-CONTI) |GRANCE||
+|[30. CONTI](https://github.com/sandra-parra/UIA/wiki/30.-CONTI) |GRANCE||
 |[31. SPOA](https://github.com/sandra-parra/UIA/wiki/31.-SPOA) |GRANCE||
 |[32. SIJUF](https://github.com/sandra-parra/UIA/wiki/32.-SIJUF) |GRANCE||
 |[33. LEGALI](https://github.com/sandra-parra/UIA/wiki/33.-LEGALI) |GRANCE||
