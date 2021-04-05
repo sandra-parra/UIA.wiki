@@ -47,7 +47,7 @@ Nombre | Responsable  | Transición |
 [18. SENTENCIAS DEL MINISTERIO DE DEFENSA](https://github.com/sandra-parra/UIA/wiki/18.-SENTENCIAS-DEL-MINISTERIO-DE-DEFENSA) |GRANCE||
 [19. COALICO](https://github.com/sandra-parra/UIA/wiki/19.-COALICO) |GRANCE||
 [20. SIEDCO](https://github.com/sandra-parra/UIA/wiki/20.-SIEDCO) |GRANCE||
-[21. SIEDCO Linea Base](https://github.com/sandra-parra/UIA/wiki/21.-SIEDCO-Linea-Base) |GRANCE||
+[21. SIEDCO Linea Base](https://github.com/sandra-parra/UIA/wiki/21.-SIEDCO-L%C3%ADnea-Base) |GRANCE||
 [22. ALISTAMIENTO FARC](https://github.com/sandra-parra/UIA/wiki/22.-ALISTAMIENTO-FARC) |GRANCE||
 [23. ALISTAMIENTO FUERZA PÚBLICA](https://github.com/sandra-parra/UIA/wiki/23.-ALISTAMIENTO-FUERZA-P%C3%9ABLICA) |GRANCE||
 [24. CNMH](https://github.com/sandra-parra/UIA/wiki/24.-CNMH) |GRANCE||
