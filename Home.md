@@ -60,7 +60,7 @@ Nombre | Responsable  | Transición |
 |[31. CONTI](https://github.com/sandra-parra/UIA/wiki/31.-CONTI) |GRANCE||
 |[32. SPOA](https://github.com/sandra-parra/UIA/wiki/32.-SPOA) |GRANCE||
 |[33. SIJUF](https://github.com/sandra-parra/UIA/wiki/33.-SIJUF) |GRANCE||
-|[34. SIJYP](https://github.com/sandra-parra/UIA/wiki/34.-SIJUF) |GRANCE||
+|[34. SIJYP](https://github.com/sandra-parra/UIA/wiki/34.-SIJYP) |GRANCE||
 |[35. LEGALI](https://github.com/sandra-parra/UIA/wiki/35.-LEGALI) |GRANCE||
 |[36. CINEP](https://github.com/sandra-parra/UIA/wiki/36.-CINEP) |GRANCE||
 |[37. UARIV](https://github.com/sandra-parra/UIA/wiki/37.-UARIV) |GRANCE||
