@@ -49,7 +49,7 @@ Nombre | Responsable  | Transición |
 [20. COALICO](https://github.com/sandra-parra/UIA/wiki/19.-COALICO) |GRANCE||
 [21. SIEDCO - METABASE](https://github.com/sandra-parra/UIA/wiki/20.-SIEDCO) |GRANCE||
 [22. SIEDCO CONSULTAS MASIVAS](https://github.com/sandra-parra/UIA/wiki/21.-SIEDCO-L%C3%ADnea-Base) |GRANCE||
-[23. ALISTAMIENTO FARC](https://github.com/sandra-parra/UIA/wiki/22.-ALISTAMIENTO-FARC) |GRANCE||
+[23. SIGI ALISTAMIENTO FARC-TABLERO DE CONTROL](https://github.com/sandra-parra/UIA/wiki/22.-ALISTAMIENTO-FARC) |GRANCE||
 [24. ALISTAMIENTO FUERZA PÚBLICA](https://github.com/sandra-parra/UIA/wiki/23.-ALISTAMIENTO-FUERZA-P%C3%9ABLICA) |GRANCE||
 [25. CNMH](https://github.com/sandra-parra/UIA/wiki/24.-CNMH) |GRANCE||
 [26. CONSULTA DE CENSO INDÍGENA DEL MINISTERIO DEL INTERIOR – DIRECCIÓN DE ASUNTOS INDÍGENAS](https://github.com/sandra-parra/UIA/wiki/25.-CONSULTA-DE-CENSO-IND%C3%8DGENA-DEL-MINISTERIO-DEL-INTERIOR-%E2%80%93-DIRECCI%C3%93N-DE-ASUNTOS-IND%C3%8DGENAS) |GRANCE||
@@ -64,7 +64,7 @@ Nombre | Responsable  | Transición |
 |[35. SIJYP](https://github.com/sandra-parra/UIA/wiki/34.-SIJYP) |GRANCE||
 |[36. LEGALI](https://github.com/sandra-parra/UIA/wiki/35.-LEGALI) |GRANCE||
 |[37. CINEP](https://github.com/sandra-parra/UIA/wiki/36.-CINEP) |GRANCE||
-|[38. SIGI GÉNESIS](https://github.com/sandra-parra/UIA/wiki/37.-UARIV) |GRANCE||
+|[38. SIGI GÉNESIS-TABLERO DE CONTROL](https://github.com/sandra-parra/UIA/wiki/37.-UARIV) |GRANCE||
 |[39. SISTEMA DE MONITOREO DE RIESGOS DE LA UNIDAD DE INVESTIGACIÓN Y ACUSACIÓN](https://github.com/sandra-parra/UIA/wiki/38.-Sistema-de-monitoreo-de-Riesgos-de-la-Unidad-de-Investigaci%C3%B3n-y-Acusaci%C3%B3n)|GRANCE||
 |[40. PROYECTO DE ESTIMACIONES HRDAG - WORKBOOK](https://github.com/sandra-parra/UIA/wiki/38.-Sistema-de-monitoreo-de-Riesgos-de-la-Unidad-de-Investigaci%C3%B3n-y-Acusaci%C3%B3n)|GRANCE||
 |[41. PROYECTO DE ESTIMACIONES HRDAG - BASE DE DATOS MAESTRA](https://github.com/sandra-parra/UIA/wiki/38.-Sistema-de-monitoreo-de-Riesgos-de-la-Unidad-de-Investigaci%C3%B3n-y-Acusaci%C3%B3n)|GRANCE||
