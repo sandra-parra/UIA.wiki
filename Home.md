@@ -69,3 +69,5 @@ Nombre | Responsable  | Transición |
 |[40. PROYECTO DE ESTIMACIONES HRDAG - WORKBOOK](https://github.com/sandra-parra/UIA/wiki/38.-Sistema-de-monitoreo-de-Riesgos-de-la-Unidad-de-Investigaci%C3%B3n-y-Acusaci%C3%B3n)|GRANCE||
 |[41. PROYECTO DE ESTIMACIONES HRDAG - BASE DE DATOS MAESTRA](https://github.com/sandra-parra/UIA/wiki/38.-Sistema-de-monitoreo-de-Riesgos-de-la-Unidad-de-Investigaci%C3%B3n-y-Acusaci%C3%B3n)|GRANCE||
 |[42. ALERTAS TEMPRANAS- DEFENSORIA DEL PUEBLO](https://github.com/sandra-parra/UIA/wiki/38.-Sistema-de-monitoreo-de-Riesgos-de-la-Unidad-de-Investigaci%C3%B3n-y-Acusaci%C3%B3n)|GRANCE||
+|[43. SIGI-GAOV](https://github.com/sandra-parra/UIA/wiki/38.-Sistema-de-monitoreo-de-Riesgos-de-la-Unidad-de-Investigaci%C3%B3n-y-Acusaci%C3%B3n)|GRANCE||
+|[42. SIGI-EJECUCIONES EXTRAJUDICIALES](https://github.com/sandra-parra/UIA/wiki/38.-Sistema-de-monitoreo-de-Riesgos-de-la-Unidad-de-Investigaci%C3%B3n-y-Acusaci%C3%B3n)|GRANCE||
