@@ -27,10 +27,10 @@ El propósito de este sitio es documentar el estado actual de las bases de datos
 
 Nombre | Responsable  | Transición |
 ---|---|---|	
-[1. Los comparecientes con apertura de incidente de incumplimiento de régimen de condicionalidad](https://github.com/sandra-parra/UIA/wiki/01.-Los-comparecientes-con-apertura-de-incidente-de-incumplimiento-de-r%C3%A9gimen-de-condicionalidad)| EIDORA |  |
+[1. LOS COMPARECIENTES CON APERTURA DE INCIDENTE DE INCUMPLIMIENTO DE RÉGIMEN DE CONDICIONALIDAD](https://github.com/sandra-parra/UIA/wiki/01.-Los-comparecientes-con-apertura-de-incidente-de-incumplimiento-de-r%C3%A9gimen-de-condicionalidad)| EIDORA |  |
 [2. LOS COMPARECIENTES EXCLUIDOS DE LA JEP](https://github.com/sandra-parra/UIA/wiki/02.-Los-comparecientes-excluidos-de-la-JEP) |  EIDORA| |	
 [3. LOS COMPARECIENTES QUE HAN SIDO LLAMADOS A VERSIONES VOLUNTARIAS ](https://github.com/sandra-parra/UIA/wiki/03.-Los-comparecientes-que-han-sido-llamados-a-versiones-voluntarias) |EIDORA  |  |
-[4. Los comparecientes que tienen la calidad de excombatientes de las FARC EP](https://github.com/sandra-parra/UIA/wiki/04.-Los-comparecientes-que-tienen-la-calidad-de-excombatientes-de-las-FARC-EP) | EIDORA |  |
+[4. LOS COMPARECIENTES QUE TIENEN LA CALIDAD DE EXCOMBATIENTES DE LAS FARC EP](https://github.com/sandra-parra/UIA/wiki/04.-Los-comparecientes-que-tienen-la-calidad-de-excombatientes-de-las-FARC-EP) | EIDORA |  |
 [5. VIVANTO METABASE](https://github.com/sandra-parra/UIA/wiki/05.-VIVANTO-METABASE) | GRANCE| |
 [6. VIVANTO ONLINE](https://github.com/sandra-parra/UIA/wiki/06.-VIVANTO-Individual) | GRANCE| |
 [7. VIVANTO CONSULTAS MASIVAS](https://github.com/sandra-parra/UIA/wiki/07.-VIVANTO-Linea-Base) | GRANCE| |
@@ -47,8 +47,8 @@ Nombre | Responsable  | Transición |
 [17. INFORMACIÓN AWA](https://github.com/sandra-parra/UIA/wiki/17.-INFORMACI%C3%93N-AWA) |GRANCE||
 [18. SENTENCIAS DEL MINISTERIO DE DEFENSA](https://github.com/sandra-parra/UIA/wiki/18.-SENTENCIAS-DEL-MINISTERIO-DE-DEFENSA) |GRANCE||
 [19. COALICO](https://github.com/sandra-parra/UIA/wiki/19.-COALICO) |GRANCE||
-[20. SIEDCO](https://github.com/sandra-parra/UIA/wiki/20.-SIEDCO) |GRANCE||
-[21. SIEDCO Linea Base](https://github.com/sandra-parra/UIA/wiki/21.-SIEDCO-L%C3%ADnea-Base) |GRANCE||
+[20. SIEDCO - METABASE](https://github.com/sandra-parra/UIA/wiki/20.-SIEDCO) |GRANCE||
+[21. SIEDCO CONSULTAS MASIVAS](https://github.com/sandra-parra/UIA/wiki/21.-SIEDCO-L%C3%ADnea-Base) |GRANCE||
 [22. ALISTAMIENTO FARC](https://github.com/sandra-parra/UIA/wiki/22.-ALISTAMIENTO-FARC) |GRANCE||
 [23. ALISTAMIENTO FUERZA PÚBLICA](https://github.com/sandra-parra/UIA/wiki/23.-ALISTAMIENTO-FUERZA-P%C3%9ABLICA) |GRANCE||
 [24. CNMH](https://github.com/sandra-parra/UIA/wiki/24.-CNMH) |GRANCE||
