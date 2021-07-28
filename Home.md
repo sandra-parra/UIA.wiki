@@ -27,7 +27,7 @@ El propósito de este sitio es documentar el estado actual de las bases de datos
 
 Nombre | Responsable  | Transición |
 ---|---|---|	
-[1. LOS COMPARECIENTES CON APERTURA DE INCIDENTE DE INCUMPLIMIENTO DE RÉGIMEN DE CONDICIONALIDAD](https://github.com/sandra-parra/UIA/wiki/01.-Los-comparecientes-con-apertura-de-incidente-de-incumplimiento-de-r%C3%A9gimen-de-condicionalidad)| EIDORA |  |
+[1. LOS COMPARECIENTES CON APERTURA DE INCIDENTE DE INCUMPLIMIENTO DE RÉGIMEN DE CONDICIONALIDAD](https://github.com/sandra-parra/UIA/wiki/01.-Los-comparecientes-con-apertura-de-incidente-de-incumplimiento-de-r%C3%A9gimen-de-condicionalidad)| EIDORA |  MARY|
 [2. LOS COMPARECIENTES EXCLUIDOS DE LA JEP](https://github.com/sandra-parra/UIA/wiki/02.-Los-comparecientes-excluidos-de-la-JEP) |  EIDORA| |	
 [3. LOS COMPARECIENTES QUE HAN SIDO LLAMADOS A VERSIONES VOLUNTARIAS ](https://github.com/sandra-parra/UIA/wiki/03.-Los-comparecientes-que-han-sido-llamados-a-versiones-voluntarias) |EIDORA  |  |
 [4. LOS COMPARECIENTES QUE TIENEN LA CALIDAD DE EXCOMBATIENTES DE LAS FARC EP](https://github.com/sandra-parra/UIA/wiki/04.-Los-comparecientes-que-tienen-la-calidad-de-excombatientes-de-las-FARC-EP) | EIDORA |  |
