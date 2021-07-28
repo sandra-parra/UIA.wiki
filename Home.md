@@ -28,17 +28,17 @@ El propósito de este sitio es documentar el estado actual de las bases de datos
 Nombre | Responsable  | Transición |
 ---|---|---|	
 [1. Los comparecientes con apertura de incidente de incumplimiento de régimen de condicionalidad](https://github.com/sandra-parra/UIA/wiki/01.-Los-comparecientes-con-apertura-de-incidente-de-incumplimiento-de-r%C3%A9gimen-de-condicionalidad)| EIDORA |  |
-[2. Los comparecientes excluidos de la JEP](https://github.com/sandra-parra/UIA/wiki/02.-Los-comparecientes-excluidos-de-la-JEP) |  EIDORA| |	
-[3. Los comparecientes que han sido llamados a versiones voluntarias](https://github.com/sandra-parra/UIA/wiki/03.-Los-comparecientes-que-han-sido-llamados-a-versiones-voluntarias) |EIDORA  |  |
+[2. LOS COMPARECIENTES EXCLUIDOS DE LA JEP](https://github.com/sandra-parra/UIA/wiki/02.-Los-comparecientes-excluidos-de-la-JEP) |  EIDORA| |	
+[3. LOS COMPARECIENTES QUE HAN SIDO LLAMADOS A VERSIONES VOLUNTARIAS ](https://github.com/sandra-parra/UIA/wiki/03.-Los-comparecientes-que-han-sido-llamados-a-versiones-voluntarias) |EIDORA  |  |
 [4. Los comparecientes que tienen la calidad de excombatientes de las FARC EP](https://github.com/sandra-parra/UIA/wiki/04.-Los-comparecientes-que-tienen-la-calidad-de-excombatientes-de-las-FARC-EP) | EIDORA |  |
 [5. VIVANTO METABASE](https://github.com/sandra-parra/UIA/wiki/05.-VIVANTO-METABASE) | GRANCE| |
 [6. VIVANTO ONLINE](https://github.com/sandra-parra/UIA/wiki/06.-VIVANTO-Individual) | GRANCE| |
 [7. VIVANTO CONSULTAS MASIVAS](https://github.com/sandra-parra/UIA/wiki/07.-VIVANTO-Linea-Base) | GRANCE| |
 [8. GÉNESIS](https://github.com/sandra-parra/UIA/wiki/08.-G%C3%89NESIS) |GRANCE | | 
 [9. ÓRDENES DE BATALLA](https://github.com/sandra-parra/UIA/wiki/09.-%C3%93RDENES-DE-BATALLA)	| GRANCE| | 
-[10. SIRDEC Aplicativo online-Consulta Individual](https://github.com/sandra-parra/UIA/wiki/10.-SIRDEC-Aplicativo)| GRANCE| | 
+[10. SIRDEC APLICATIVO ONLINE-CONSULTA INDIVIDUAL](https://github.com/sandra-parra/UIA/wiki/10.-SIRDEC-Aplicativo)| GRANCE| | 
 [11. SIRDEC METABASE](https://github.com/sandra-parra/UIA/wiki/11.-SIRDEC-Base-de-Datos)| GRANCE| | 
-[11. SIRDEC Consultas Masivas](https://github.com/sandra-parra/UIA/wiki/11.-SIRDEC-Base-de-Datos)| GRANCE| | 
+[11. SIRDEC CONSULTAS MASIVAS](https://github.com/sandra-parra/UIA/wiki/11.-SIRDEC-Base-de-Datos)| GRANCE| | 
 [12. HOJAS DE VIDA](https://github.com/sandra-parra/UIA/wiki/12.-HOJAS-DE-VIDA) |GRANCE||
 [13. OACP](https://github.com/sandra-parra/UIA/wiki/13.-OACP) |GRANCE||
 [14. LAYNA](https://github.com/sandra-parra/UIA/wiki/14.-LAYNA) |GRANCE||
