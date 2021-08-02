@@ -36,7 +36,7 @@ Nombre | Responsable  | Transición |
 [7. VIVANTO CONSULTAS MASIVAS](https://github.com/sandra-parra/UIA/wiki/07.-VIVANTO-CONSULTAS-MASIVAS) | GRANCE|MARY |
 [8. GÉNESIS](https://github.com/sandra-parra/UIA/wiki/08.-G%C3%89NESIS) |GRANCE |PAULA | 
 [9. ÓRDENES DE BATALLA](https://github.com/sandra-parra/UIA/wiki/09.-%C3%93RDENES-DE-BATALLA)	| GRANCE| PAULA| 
-[10. SIRDEC APLICATIVO ONLINE-CONSULTA INDIVIDUAL](https://github.com/sandra-parra/UIA/wiki/10.-SIRDEC-Aplicativo)| GRANCE|PAULA | 
+[10. SIRDEC APLICATIVO ONLINE-CONSULTA INDIVIDUAL](https://github.com/sandra-parra/UIA/wiki/10.-SIRDEC-APLICATIVO-ONLINE-CONSULTA-INDIVIDUAL)| GRANCE|PAULA | 
 [11. SIRDEC METABASE](https://github.com/sandra-parra/UIA/wiki/11.-SIRDEC-Base-de-Datos)| GRANCE|PAULA | 
 [12. SIRDEC CONSULTAS MASIVAS](https://github.com/sandra-parra/UIA/wiki/11.-SIRDEC-Base-de-Datos)| GRANCE|PAULA | 
 [13. HOJAS DE VIDA INTEGRANTES FARC](https://github.com/sandra-parra/UIA/wiki/13.-HOJAS-DE-VIDA-INTEGRANTES-FARC) |GRANCE|PAULA|
