@@ -44,8 +44,8 @@ Nombre | Responsable  | Transición |
 [15. LAYNA](https://github.com/sandra-parra/UIA/wiki/14.-LAYNA) |GRANCE|MARY|
 [16. SIIJT](https://github.com/sandra-parra/UIA/wiki/15.-SIIJT) |GRANCE|LINA|
 [17. EL INFORME](https://github.com/sandra-parra/UIA/wiki/16.-EL-INFORME) |GRANCE|LINA|
-[18. INFORMACIÓN AWA](https://github.com/sandra-parra/UIA/wiki/17.-INFORMACI%C3%93N-AWA) |GRANCE|LINA|
-[19. SENTENCIAS DEL MINISTERIO DE DEFENSA](https://github.com/sandra-parra/UIA/wiki/18.-SENTENCIAS-DEL-MINISTERIO-DE-DEFENSA) |GRANCE|MARY|
+[18. INFORMACIÓN AWA](https://github.com/sandra-parra/UIA/wiki/18.-INFORMACI%C3%93N-AWA) |GRANCE|LINA|
+[19. SENTENCIAS DEL MINISTERIO DE DEFENSA](https://github.com/sandra-parra/UIA/wiki/19.-SENTENCIAS-DEL-MINISTERIO-DE-DEFENSA) |GRANCE|MARY|
 [20. COALICO](https://github.com/sandra-parra/UIA/wiki/20.-COALICO) |GRANCE|PAULA|
 [21. SIEDCO - METABASE](https://github.com/sandra-parra/UIA/wiki/20.-SIEDCO) |GRANCE|PAULA|
 [22. SIEDCO CONSULTAS MASIVAS](https://github.com/sandra-parra/UIA/wiki/21.-SIEDCO-L%C3%ADnea-Base) |GRANCE|PAULA|
