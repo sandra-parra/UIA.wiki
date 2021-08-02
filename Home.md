@@ -63,7 +63,7 @@ Nombre | Responsable  | Transición |
 |[34. SIJUF](https://github.com/sandra-parra/UIA/wiki/33.-SIJUF) |GRANCE|LINA Y PAULA|
 |[35. LEGALI](https://github.com/sandra-parra/UIA/wiki/35.-LEGALI) |GRANCE|PAULA|
 |[36. CINEP](https://github.com/sandra-parra/UIA/wiki/36.-CINEP) |GRANCE|PAULA|
-|[37. SIGI GÉNESIS-TABLERO DE CONTROL](https://github.com/sandra-parra/UIA/wiki/37.-UARIV) |GRANCE|PAULA|
+|[37. SIGI GÉNESIS-TABLERO DE CONTROL](https://github.com/sandra-parra/UIA/wiki/37.-SIGI-G%C3%89NESIS-TABLERO-DE-CONTROL |GRANCE|PAULA|
 |[38. SISTEMA DE MONITOREO DE RIESGOS DE LA UNIDAD DE INVESTIGACIÓN Y ACUSACIÓN](https://github.com/sandra-parra/UIA/wiki/38.-Sistema-de-monitoreo-de-Riesgos-de-la-Unidad-de-Investigaci%C3%B3n-y-Acusaci%C3%B3n)|GRANCE|LINA|
 |[39. PROYECTO DE ESTIMACIONES HRDAG - WORKBOOK](https://github.com/sandra-parra/UIA/wiki/39.-PROYECTO-DE-ESTIMACIONES-HRDAG---WORKBOOK)|GRANCE|LINA|
 |[40. PROYECTO DE ESTIMACIONES HRDAG - BASE DE DATOS MAESTRA](https://github.com/sandra-parra/UIA/wiki/40.-PROYECTO-DE-ESTIMACIONES-HRDAG---BASE-DE-DATOS-MAESTRA)|GRANCE|LINA|
