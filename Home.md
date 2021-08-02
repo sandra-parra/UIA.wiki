@@ -32,7 +32,7 @@ Nombre | Responsable  | Transición |
 [3. LOS COMPARECIENTES QUE HAN SIDO LLAMADOS A VERSIONES VOLUNTARIAS ](https://github.com/sandra-parra/UIA/wiki/03.-Los-comparecientes-que-han-sido-llamados-a-versiones-voluntarias) |EIDORA  |  MARY|
 [4. LOS COMPARECIENTES QUE TIENEN LA CALIDAD DE EXCOMBATIENTES DE LAS FARC EP](https://github.com/sandra-parra/UIA/wiki/04.-Los-comparecientes-que-tienen-la-calidad-de-excombatientes-de-las-FARC-EP) | EIDORA | MARY |
 [5. VIVANTO METABASE](https://github.com/sandra-parra/UIA/wiki/05.-VIVANTO-METABASE) | GRANCE|MARY |
-[6. VIVANTO ONLINE](https://github.com/sandra-parra/UIA/wiki/06.-VIVANTO-Individual) | GRANCE| MARY|
+[6. VIVANTO ONLINE](https://github.com/sandra-parra/UIA/wiki/06.-VIVANTO-ONLINE) | GRANCE| MARY|
 [7. VIVANTO CONSULTAS MASIVAS](https://github.com/sandra-parra/UIA/wiki/07.-VIVANTO-Linea-Base) | GRANCE|MARY |
 [8. GÉNESIS](https://github.com/sandra-parra/UIA/wiki/08.-G%C3%89NESIS) |GRANCE |PAULA | 
 [9. ÓRDENES DE BATALLA](https://github.com/sandra-parra/UIA/wiki/09.-%C3%93RDENES-DE-BATALLA)	| GRANCE| PAULA| 
