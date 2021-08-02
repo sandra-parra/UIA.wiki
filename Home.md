@@ -40,10 +40,10 @@ Nombre | Responsable  | Transición |
 [11. SIRDEC METABASE](https://github.com/sandra-parra/UIA/wiki/11.-SIRDEC-Base-de-Datos)| GRANCE|PAULA | 
 [12. SIRDEC CONSULTAS MASIVAS](https://github.com/sandra-parra/UIA/wiki/11.-SIRDEC-Base-de-Datos)| GRANCE|PAULA | 
 [13. HOJAS DE VIDA INTEGRANTES FARC](https://github.com/sandra-parra/UIA/wiki/12.-HOJAS-DE-VIDA) |GRANCE|PAULA|
-[14. OACP](https://github.com/sandra-parra/UIA/wiki/13.-OACP) |GRANCE|PAULA|
-[15. LAYNA](https://github.com/sandra-parra/UIA/wiki/14.-LAYNA) |GRANCE|MARY|
-[16. SIIJT](https://github.com/sandra-parra/UIA/wiki/15.-SIIJT) |GRANCE|LINA|
-[17. EL INFORME](https://github.com/sandra-parra/UIA/wiki/16.-EL-INFORME) |GRANCE|LINA|
+[14. OACP](https://github.com/sandra-parra/UIA/wiki/14.-OACP) |GRANCE|PAULA|
+[15. LAYNA](https://github.com/sandra-parra/UIA/wiki/15.-LAYNA) |GRANCE|MARY|
+[16. SIIJT](https://github.com/sandra-parra/UIA/wiki/16.-SIIJT) |GRANCE|LINA|
+[17. EL INFORME](https://github.com/sandra-parra/UIA/wiki/17.-EL-INFORME) |GRANCE|LINA|
 [18. INFORMACIÓN AWA](https://github.com/sandra-parra/UIA/wiki/18.-INFORMACI%C3%93N-AWA) |GRANCE|LINA|
 [19. SENTENCIAS DEL MINISTERIO DE DEFENSA](https://github.com/sandra-parra/UIA/wiki/19.-SENTENCIAS-DEL-MINISTERIO-DE-DEFENSA) |GRANCE|MARY|
 [20. COALICO](https://github.com/sandra-parra/UIA/wiki/20.-COALICO) |GRANCE|PAULA|
