@@ -59,8 +59,8 @@ Nombre | Responsable  | Transición |
 [30. OBSERVATORIO DE MEMORIA Y CONFLICTO DEL CNMH](https://github.com/sandra-parra/UIA/wiki/29.-OBSERVATORIO-DE-MEMORIA-Y-CONFLICTO-DEL-CNMH) |GRANCE|LINA|
 [31. INSUMOS CASOS GRANCE](https://github.com/sandra-parra/UIA/wiki/30.-INSUMOS-CASOS-GRANCE) |GRANCE|PAULA Y LINA|
 |[32. CONTI](https://github.com/sandra-parra/UIA/wiki/31.-CONTI) |GRANCE|LINA|
-|[33. SPOA](https://github.com/sandra-parra/UIA/wiki/32.-SPOA) |GRANCE|LINA Y PAULA|
-|[34. SIJUF](https://github.com/sandra-parra/UIA/wiki/33.-SIJUF) |GRANCE|LINA Y PAULA|
+|[33. SPOA](https://github.com/sandra-parra/UIA/wiki/33.-SPOA) |GRANCE|LINA Y PAULA|
+|[34. SIJUF](https://github.com/sandra-parra/UIA/wiki/34.-SIJUF) |GRANCE|LINA Y PAULA|
 |[35. LEGALI](https://github.com/sandra-parra/UIA/wiki/35.-LEGALI) |GRANCE|PAULA|
 |[36. CINEP](https://github.com/sandra-parra/UIA/wiki/36.-CINEP) |GRANCE|PAULA|
 |[37. SIGI GÉNESIS-TABLERO DE CONTROL](https://github.com/sandra-parra/UIA/wiki/37.-SIGI-G%C3%89NESIS-TABLERO-DE-CONTROL) |GRANCE|PAULA|
