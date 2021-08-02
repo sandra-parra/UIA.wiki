@@ -57,8 +57,8 @@ Nombre | Responsable  | Transición |
 [28. OBSERVATORIO DEL DELITO](https://github.com/sandra-parra/UIA/wiki/27.-OBSERVATORIO-DEL-DELITO) |GRANCE|PAULA|
 [29. BASE DE DATOS UNICA AFILIADOS AL SGSSS- ADRES](https://github.com/sandra-parra/UIA/wiki/28.-BASE-DE-DATOS-UNICA-AFILIADOS-AL-SGSSS--ADRES) |GRANCE|LINA|
 [30. OBSERVATORIO DE MEMORIA Y CONFLICTO DEL CNMH](https://github.com/sandra-parra/UIA/wiki/29.-OBSERVATORIO-DE-MEMORIA-Y-CONFLICTO-DEL-CNMH) |GRANCE|LINA|
-[31. INSUMOS CASOS GRANCE](https://github.com/sandra-parra/UIA/wiki/30.-INSUMOS-CASOS-GRANCE) |GRANCE|PAULA Y LINA|
-|[32. CONTI](https://github.com/sandra-parra/UIA/wiki/31.-CONTI) |GRANCE|LINA|
+[31. INSUMOS CASOS GRANCE](https://github.com/sandra-parra/UIA/wiki/31.-INSUMOS-CASOS-GRANCE) |GRANCE|PAULA Y LINA|
+|[32. CONTI](https://github.com/sandra-parra/UIA/wiki/32.-CONTI) |GRANCE|LINA|
 |[33. SPOA](https://github.com/sandra-parra/UIA/wiki/33.-SPOA) |GRANCE|LINA Y PAULA|
 |[34. SIJUF](https://github.com/sandra-parra/UIA/wiki/34.-SIJUF) |GRANCE|LINA Y PAULA|
 |[35. LEGALI](https://github.com/sandra-parra/UIA/wiki/35.-LEGALI) |GRANCE|PAULA|
