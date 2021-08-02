@@ -39,7 +39,7 @@ Nombre | Responsable  | Transición |
 [10. SIRDEC APLICATIVO ONLINE-CONSULTA INDIVIDUAL](https://github.com/sandra-parra/UIA/wiki/10.-SIRDEC-Aplicativo)| GRANCE|PAULA | 
 [11. SIRDEC METABASE](https://github.com/sandra-parra/UIA/wiki/11.-SIRDEC-Base-de-Datos)| GRANCE|PAULA | 
 [12. SIRDEC CONSULTAS MASIVAS](https://github.com/sandra-parra/UIA/wiki/11.-SIRDEC-Base-de-Datos)| GRANCE|PAULA | 
-[13. HOJAS DE VIDA INTEGRANTES FARC](https://github.com/sandra-parra/UIA/wiki/12.-HOJAS-DE-VIDA) |GRANCE|PAULA|
+[13. HOJAS DE VIDA INTEGRANTES FARC](https://github.com/sandra-parra/UIA/wiki/13.-HOJAS-DE-VIDA-INTEGRANTES-FARC) |GRANCE|PAULA|
 [14. OACP](https://github.com/sandra-parra/UIA/wiki/14.-OACP) |GRANCE|PAULA|
 [15. LAYNA](https://github.com/sandra-parra/UIA/wiki/15.-LAYNA) |GRANCE|MARY|
 [16. SIIJT](https://github.com/sandra-parra/UIA/wiki/16.-SIIJT) |GRANCE|LINA|
