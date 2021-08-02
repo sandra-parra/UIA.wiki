@@ -67,6 +67,6 @@ Nombre | Responsable  | Transición |
 |[38. SISTEMA DE MONITOREO DE RIESGOS DE LA UNIDAD DE INVESTIGACIÓN Y ACUSACIÓN](https://github.com/sandra-parra/UIA/wiki/38.-Sistema-de-monitoreo-de-Riesgos-de-la-Unidad-de-Investigaci%C3%B3n-y-Acusaci%C3%B3n)|GRANCE|LINA|
 |[39. PROYECTO DE ESTIMACIONES HRDAG - WORKBOOK](https://github.com/sandra-parra/UIA/wiki/38.-Sistema-de-monitoreo-de-Riesgos-de-la-Unidad-de-Investigaci%C3%B3n-y-Acusaci%C3%B3n)|GRANCE|LINA|
 |[40. PROYECTO DE ESTIMACIONES HRDAG - BASE DE DATOS MAESTRA](https://github.com/sandra-parra/UIA/wiki/38.-Sistema-de-monitoreo-de-Riesgos-de-la-Unidad-de-Investigaci%C3%B3n-y-Acusaci%C3%B3n)|GRANCE|LINA|
-|[41. ALERTAS TEMPRANAS- DEFENSORIA DEL PUEBLO](https://github.com/sandra-parra/UIA/wiki/38.-Sistema-de-monitoreo-de-Riesgos-de-la-Unidad-de-Investigaci%C3%B3n-y-Acusaci%C3%B3n)|GRANCE|LINA|
+|[41. ALERTAS TEMPRANAS- DEFENSORIA DEL PUEBLO](https://github.com/sandra-parra/UIA/wiki/41.-ALERTAS-TEMPRANAS--DEFENSORIA-DEL-PUEBLO)|GRANCE|LINA|
 |[42. SIGI-GAOV](https://github.com/sandra-parra/UIA/wiki/42.-SIGI-GAOV)|GRANCE|LINA|
 |[43. SIGI-EJECUCIONES EXTRAJUDICIALES](https://github.com/sandra-parra/UIA/wiki/43.-SIGI-EJECUCIONES-EXTRAJUDICIALES)|GRANCE|LINA|
