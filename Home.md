@@ -47,7 +47,7 @@ Nombre | Responsable  | Transición |
 [18. INFORMACIÓN AWA](https://github.com/sandra-parra/UIA/wiki/18.-INFORMACI%C3%93N-AWA) |GRANCE|LINA|
 [19. SENTENCIAS DEL MINISTERIO DE DEFENSA](https://github.com/sandra-parra/UIA/wiki/19.-SENTENCIAS-DEL-MINISTERIO-DE-DEFENSA) |GRANCE|MARY|
 [20. COALICO](https://github.com/sandra-parra/UIA/wiki/20.-COALICO) |GRANCE|PAULA|
-[21. SIEDCO - METABASE](https://github.com/sandra-parra/UIA/wiki/20.-SIEDCO) |GRANCE|PAULA|
+[21. SIEDCO - METABASE](https://github.com/sandra-parra/UIA/wiki/21.-SIEDCO---METABASE) |GRANCE|PAULA|
 [22. SIEDCO CONSULTAS MASIVAS](https://github.com/sandra-parra/UIA/wiki/21.-SIEDCO-L%C3%ADnea-Base) |GRANCE|PAULA|
 [23. SIGI ALISTAMIENTO FARC-TABLERO DE CONTROL](https://github.com/sandra-parra/UIA/wiki/23.-SIGI-ALISTAMIENTO-FARC-TABLERO-DE-CONTROL) |GRANCE|LINA|
 [24. ALISTAMIENTO FUERZA PÚBLICA](https://github.com/sandra-parra/UIA/wiki/24.-ALISTAMIENTO-FUERZA-P%C3%9ABLICA) |GRANCE|LINA|
