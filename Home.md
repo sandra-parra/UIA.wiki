@@ -60,7 +60,7 @@ Nombre | Responsable  | Transición |
 [31. INSUMOS CASOS GRANCE](https://github.com/sandra-parra/UIA/wiki/31.-INSUMOS-CASOS-GRANCE) |GRANCE|PAULA Y LINA|
 |[32. SISTEMA DE GESTIÓN DOCUMENTAL DE LA JEP -CONTI](https://github.com/sandra-parra/UIA/wiki/32.-CONTI) |GRANCE|LINA|
 |[33. SPOA](https://github.com/sandra-parra/UIA/wiki/33.-SPOA) |GRANCE|LINA Y PAULA|
-|[34. SIJUF](https://github.com/sandra-parra/UIA/wiki/34.-SIJUF) |GRANCE|LINA Y PAULA|
+|[34. SIJYP](https://github.com/sandra-parra/UIA/wiki/34.-SIJYP) |GRANCE|LINA Y PAULA|
 |[35. LEGALI](https://github.com/sandra-parra/UIA/wiki/35.-LEGALI) |GRANCE|PAULA|
 |[36. CINEP](https://github.com/sandra-parra/UIA/wiki/36.-CINEP) |GRANCE|PAULA|
 |[37. SIGI GÉNESIS-TABLERO DE CONTROL](https://github.com/sandra-parra/UIA/wiki/37.-SIGI-G%C3%89NESIS-TABLERO-DE-CONTROL) |GRANCE|PAULA|
