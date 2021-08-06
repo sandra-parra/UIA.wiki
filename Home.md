@@ -16,9 +16,9 @@
 4. Mecanismo jurídico de la recepción de la información.<br>
 5. Ruta de acceso a la base de datos, plataforma o sistema.<br>
 6. Qué grupos de la Unidad de Investigación y Acusación tienen acceso. <br>
-7. Cómo solicitar el acceso bases de datos, plataforma o sistema.<br>
+7. Cómo solicitar el acceso a las bases de datos, plataformas o sistemas.<br>
 8. Cómo solicitar una consulta.<br>
-9. Cómo se cita el acceso bases de datos, plataforma o sistema. 
+9. Cómo se cita el acceso a las bases de datos, plataformas o sistemas. 
 <br> </p>
 
 
