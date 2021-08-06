@@ -8,7 +8,7 @@
 
 
 
-<p align='justify'> El propósito de este sitio es documentar el estado actual de las bases de datos usadas por el Grupo de Análisis, Contexto y Estadística (GRANCE) de la Unidad de Investigación y Acusación (UIA) de la Jurisdicción Especial para la Paz (JEP )para este labor. Usaremos los siguientes criterios:
+<p align='justify'> El propósito de este sitio es documentar el estado actual de las bases de datos usadas por el Grupo de Análisis, Contexto y Estadística (GRANCE) de la Unidad de Investigación y Acusación (UIA) de la Jurisdicción Especial para la Paz (JEP) para este labor. Usaremos los siguientes criterios:
 <br> <br>
 1. Nombre de la base de datos. <br>
 2. Información de la gestión de la base. <br>
