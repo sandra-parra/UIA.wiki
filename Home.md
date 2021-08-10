@@ -61,7 +61,7 @@ Nombre | Responsable  | Transición |
 |[32. SPOA](https://github.com/sandra-parra/UIA/wiki/33.-SPOA) |GRANCE|LINA Y PAULA|
 |[33. SIJYP](https://github.com/sandra-parra/UIA/wiki/34.-SIJYP) |GRANCE|LINA Y PAULA|
 |[34. LEGALI](https://github.com/sandra-parra/UIA/wiki/35.-LEGALI) |GRANCE|PAULA|
-|[35. CINEP](https://github.com/sandra-parra/UIA/wiki/36.-CINEP) |GRANCE|PAULA|
+|[35. CINEP](https://github.com/sandra-parra/UIA/wiki/35.-CINEP) |GRANCE|PAULA|
 |[36. SIGI GÉNESIS-TABLERO DE CONTROL](https://github.com/sandra-parra/UIA/wiki/36.-SIGI-G%C3%89NESIS-TABLERO-DE-CONTROL) |GRANCE|PAULA|
 |[37. SISTEMA DE MONITOREO DE RIESGOS DE LA UNIDAD DE INVESTIGACIÓN Y ACUSACIÓN](https://github.com/sandra-parra/UIA/wiki/37.-SISTEMA-DE-MONITOREO-DE-RIESGOS-DE-LA-UNIDAD-DE-INVESTIGACI%C3%93N-Y-ACUSACI%C3%93N)|GRANCE|LINA|
 |[38. PROYECTO DE ESTIMACIONES HRDAG - WORKBOOK](https://github.com/sandra-parra/UIA/wiki/38.-PROYECTO-DE-ESTIMACIONES-HRDAG---WORKBOOK)|GRANCE|LINA|
