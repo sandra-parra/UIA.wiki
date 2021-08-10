@@ -56,7 +56,7 @@ Nombre | Responsable  | Transición |
 [27. BASES DE DATOS DE ABIGEATO DE LA POLICÍA](https://github.com/sandra-parra/UIA/wiki/27.-BASES-DE-DATOS-DE-ABIGEATO-DE-LA-POLIC%C3%8DA) |GRANCE|PAULA|
 [28. BASE DE DATOS UNICA AFILIADOS AL SGSSS- ADRES](https://github.com/sandra-parra/UIA/wiki/29.-BASE-DE-DATOS-UNICA-AFILIADOS-AL-SGSSS--ADRES) |GRANCE|LINA|
 [29. OBSERVATORIO DE MEMORIA Y CONFLICTO DEL CNMH](https://github.com/sandra-parra/UIA/wiki/30.-OBSERVATORIO-DE-MEMORIA-Y-CONFLICTO-DEL-CNMH) |GRANCE|LINA|
-[30. INSUMOS CASOS GRANCE](https://github.com/sandra-parra/UIA/wiki/31.-INSUMOS-CASOS-GRANCE) |GRANCE|PAULA Y LINA|
+[30. INSUMOS CASOS GRANCE](https://github.com/sandra-parra/UIA/wiki/30.-INSUMOS-CASOS-GRANCE) |GRANCE|PAULA Y LINA|
 |[31. SISTEMA DE GESTIÓN DOCUMENTAL DE LA JEP -CONTI](https://github.com/sandra-parra/UIA/wiki/31.-CONTI) |GRANCE|LINA|
 |[32. SPOA](https://github.com/sandra-parra/UIA/wiki/32.-SPOA) |GRANCE|LINA Y PAULA|
 |[33. SIJYP](https://github.com/sandra-parra/UIA/wiki/33.-SIJYP) |GRANCE|LINA Y PAULA|
