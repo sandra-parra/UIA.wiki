@@ -11,14 +11,14 @@
 <p align='justify'> El propósito de este sitio es documentar el estado actual de las bases de datos usadas por el Grupo de Análisis, Contexto y Estadística (GRANCE) de la Unidad de Investigación y Acusación (UIA) de la Jurisdicción Especial para la Paz (JEP) para este labor. Usaremos los siguientes criterios:
 <br> <br>
 1. Nombre de la base de datos. <br>
-2. Información de la gestión de la base. <br>
-3. Información de la base. <br>
-4. Mecanismo jurídico de la recepción de la información.<br>
-5. Ruta de acceso a la base de datos, plataforma o sistema.<br>
-6. Qué grupos de la Unidad de Investigación y Acusación tienen acceso. <br>
-7. Cómo solicitar el acceso a las bases de datos, plataformas o sistemas.<br>
-8. Cómo solicitar una consulta.<br>
-9. Cómo se cita el acceso a las bases de datos, plataformas o sistemas. 
+2. Descripción del contenido de información de cada conjunto de datos. <br>
+3. Información de la gestión de la base. Entidad responsable de la base de datos, sistema o plataforma. <br>
+4. Información de la base.<br>
+5. Mecanismo jurídico de la recepción de la información. <br>
+6. Ruta de acceso a la base de datos, plataforma o sistema. <br>
+7. Qué grupos de la Unidad de Investigación y Acusación tienen acceso.<br>
+8. Cómo solicitar el acceso a la base de datos, plataforma o sistema.<br>
+9. Cómo se cita el acceso a la base de datos, plataforma o sistema.
 <br> <br> </p>
 
 
